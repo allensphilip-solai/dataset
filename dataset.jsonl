@@ -1,3 +1,1003 @@
+{"noisy": "patieten har feber och hosta.", "clean": "patienten har feber och hosta."}
+{"noisy": "blodprovet viser högt socker.", "clean": "blodprovet visar högt socker."}
+{"noisy": "ekg vissade sinus rymt.", "clean": "ekg visade sinus rytm."}
+{"noisy": "patient har smaärta i bröste.", "clean": "patient har smärta i bröstet."}
+{"noisy": "ct buk vissade ingen patoligi.", "clean": "ct buk visade ingen patologi."}
+{"noisy": "temp var trettio nio komma två grader.", "clean": "temp var trettionio komma två grader."}
+{"noisy": "patient klagar på yrssel och trötthett.", "clean": "patient klagar på yrsel och trötthet."}
+{"noisy": "leverproverna äe lätt förhöjda.", "clean": "leverproverna är lätt förhöjda."}
+{"noisy": "andning frekvens tjugo två per minut.", "clean": "andningsfrekvens tjugotvå per minut."}
+{"noisy": "patienten äter metfromin varje dag.", "clean": "patienten äter metformin varje dag."}
+{"noisy": "ingen allergi mot pencillin.", "clean": "ingen allergi mot penicillin."}
+{"noisy": "patienten dricker lite vätscka.", "clean": "patienten dricker lite vätska."}
+{"noisy": "puls var hundra tio per minut.", "clean": "puls var hundratio per minut."}
+{"noisy": "bt var hundratrettio över åttio.", "clean": "bt var hundratrettio över åttio."}
+{"noisy": "patient nekar bröstsmärta.", "clean": "patienten nekar bröstsmärta."}
+{"noisy": "ingen andningsbesvär i vila.", "clean": "ingen andningsbesvär i vila."}
+{"noisy": "patient har tagit alvedon hemma.", "clean": "patienten har tagit alvedon hemma."}
+{"noisy": "febern började igåår kväll.", "clean": "febern började igår kväll."}
+{"noisy": "hosta torr utan slemm.", "clean": "hosta torr utan slem."}
+{"noisy": "ekg utan avvikleser.", "clean": "ekg utan avvikelser."}
+{"noisy": "patienten har ont i magen.", "clean": "patienten har ont i magen."}
+{"noisy": "aptit lite nedsad.", "clean": "aptiten är lite nedsatt."}
+{"noisy": "patient sover dålgt på natten.", "clean": "patienten sover dåligt på natten."}
+{"noisy": "temp 38 komma noll grader.", "clean": "temp 38,0 grader."}
+{"noisy": "patient uppger illamånde och huvudvärk.", "clean": "patienten uppger illamående och huvudvärk."}
+{"noisy": "ingen kräkning observeraad.", "clean": "ingen kräkning observerad."}
+{"noisy": "patient går med käpp vid gång.", "clean": "patienten går med käpp vid gång."}
+{"noisy": "ct thorax vissar ingen emboli.", "clean": "ct thorax visar ingen emboli."}
+{"noisy": "urinprovet posetivt för leukocyter.", "clean": "urinprovet positivt för leukocyter."}
+{"noisy": "patient rör sig obekvämt.", "clean": "patienten rör sig obekvämt."}
+{"noisy": "hud blek och kall.", "clean": "huden är blek och kall."}
+{"noisy": "leverprover inom refrenas.", "clean": "leverprover inom referens."}
+{"noisy": "patient haft svettninga nattid.", "clean": "patienten har haft svettningar nattetid."}
+{"noisy": "ct hjärna utan patlogiska fynd.", "clean": "ct hjärna utan patologiska fynd."}
+{"noisy": "patient äter blodtrycksmedcin.", "clean": "patienten äter blodtrycksmedicin."}
+{"noisy": "trötthet har ökat sen igår.", "clean": "tröttheten har ökat sedan igår."}
+{"noisy": "patient säger det gör ont vid anding.", "clean": "patienten säger det gör ont vid andning."}
+{"noisy": "blodsocker tolv komma fyra mmol per liter.", "clean": "blodsocker tolv komma fyra mmol per liter."}
+{"noisy": "patient haft ont i höger ben.", "clean": "patienten har haft ont i höger ben."}
+{"noisy": "ingen smärta kvar nu.", "clean": "ingen smärta kvar nu."}
+{"noisy": "blodtryck stabilt vid kontroll.", "clean": "blodtrycket stabilt vid kontroll."}
+{"noisy": "patient äter normalt igen.", "clean": "patienten äter normalt igen."}
+{"noisy": "urin färg mörkgul.", "clean": "urinen är mörkgul."}
+{"noisy": "patient uppger domning i fingrarna.", "clean": "patienten uppger domning i fingrarna."}
+{"noisy": "puls svag men regelbunden.", "clean": "pulsen är svag men regelbunden."}
+{"noisy": "temp normal nu.", "clean": "temperaturen är normal nu."}
+{"noisy": "ekg visar takykardi.", "clean": "ekg visar takykardi."}
+{"noisy": "blodgas normal.", "clean": "blodgasen är normal."}
+{"noisy": "patienten gick hem igår.", "clean": "patienten gick hem igår."}
+{"noisy": "hosta mild men kvarstår.", "clean": "hostan är mild men kvarstår."}
+{"noisy": "patient säger magen känns spänd.", "clean": "patienten säger magen känns spänd."}
+{"noisy": "ingen feber idag.", "clean": "ingen feber idag."}
+{"noisy": "smärta vid rörelse.", "clean": "smärta vid rörelse."}
+{"noisy": "ekg med lätt st höjning.", "clean": "ekg med lätt st-höjning."}
+{"noisy": "patient klagar på huvudvärkk.", "clean": "patient klagar på huvudvärk."}
+{"noisy": "ingen dyspne vid vila.", "clean": "ingen dyspné vid vila."}
+{"noisy": "andningen låter rent.", "clean": "andningen låter ren."}
+{"noisy": "patient har tagit sin medicin.", "clean": "patienten har tagit sin medicin."}
+{"noisy": "ingen diarrhe senaste dygnet.", "clean": "ingen diarré senaste dygnet."}
+{"noisy": "patient vill prata med läkaren.", "clean": "patienten vill prata med läkaren."}
+{"noisy": "temp trettio sju komma åtta grader.", "clean": "temp 37,8 grader."}
+{"noisy": "ekg visade sinus takykardi.", "clean": "ekg visade sinustakykardi."}
+{"noisy": "blodprovet visar förhöjt crp.", "clean": "blodprovet visar förhöjt crp."}
+{"noisy": "patient fått smärtstillande morfin.", "clean": "patienten har fått smärtstillande morfin."}
+{"noisy": "ct buk utan patologi.", "clean": "ct buk utan patologi."}
+{"noisy": "patient varit trött i flera dagar.", "clean": "patienten har varit trött i flera dagar."}
+{"noisy": "andning normal frekvens.", "clean": "andningen är normal i frekvens."}
+{"noisy": "ingen svullnad i benen.", "clean": "ingen svullnad i benen."}
+{"noisy": "patient klagar över tryck över bröstet.", "clean": "patienten klagar över tryck över bröstet."}
+{"noisy": "febern har gått ner sen igår.", "clean": "febern har gått ner sedan igår."}
+{"noisy": "puls nittio slag per minut.", "clean": "pulsen är nittio slag per minut."}
+{"noisy": "blodtryck hundra över sextiofem.", "clean": "blodtrycket är 100/65."}
+{"noisy": "patient rökare sedan tio år.", "clean": "patienten är rökare sedan tio år."}
+{"noisy": "ingen hosta på morgonen.", "clean": "ingen hosta på morgonen."}
+{"noisy": "patient nekar allergi.", "clean": "patienten nekar allergi."}
+{"noisy": "leverstatus lätt förhöjt alat.", "clean": "leverstatus lätt förhöjt alat."}
+{"noisy": "patient klagar på trötthet och huvudverk.", "clean": "patienten klagar på trötthet och huvudvärk."}
+{"noisy": "ingen illamånde just nu.", "clean": "ingen illamående just nu."}
+{"noisy": "ct thorax visar pleuravätska.", "clean": "ct thorax visar pleuravätska."}
+{"noisy": "patient har buksmärta sedan tre dagar.", "clean": "patienten har buksmärta sedan tre dagar."}
+{"noisy": "ingen blod i urinen.", "clean": "ingen blod i urinen."}
+{"noisy": "puls regelbunden rytm.", "clean": "pulsen är regelbunden rytm."}
+{"noisy": "patient känner sig bättre idag.", "clean": "patienten känner sig bättre idag."}
+{"noisy": "temp 36 komma åtta grader.", "clean": "temp 36,8 grader."}
+{"noisy": "blodgas visar lätt acidos.", "clean": "blodgas visar lätt acidos."}
+{"noisy": "ingen feber längre.", "clean": "ingen feber längre."}
+{"noisy": "patient sover lugnt.", "clean": "patienten sover lugnt."}
+{"noisy": "ct hjärna visar ingen blödning.", "clean": "ct hjärna visar ingen blödning."}
+{"noisy": "ekg visade normala värden.", "clean": "ekg visade normala värden."}
+{"noisy": "patient har hostat i en vecka.", "clean": "patienten har hostat i en vecka."}
+{"noisy": "leverprover något stegrade.", "clean": "leverproverna något stegrade."}
+{"noisy": "ingen illamående rapporterad.", "clean": "ingen illamående rapporterad."}
+{"noisy": "patient har huvudvärk sedan igår.", "clean": "patienten har huvudvärk sedan igår."}
+{"noisy": "blodtryck 125 över 75.", "clean": "blodtrycket är 125/75."}
+{"noisy": "puls 80 regelbunden.", "clean": "pulsen är 80 regelbunden."}
+{"noisy": "temp 37 komma 2 grader.", "clean": "temp 37,2 grader."}
+{"noisy": "patient klagar på smärta vid sväljning.", "clean": "patienten klagar på smärta vid sväljning."}
+{"noisy": "ekg utan avvikelse.", "clean": "ekg utan avvikelse."}
+{"noisy": "patient känner sig trött men bättre.", "clean": "patienten känner sig trött men bättre."}
+{"noisy": "ingen ny feber noteras.", "clean": "ingen ny feber noteras."}
+{"noisy": "patinten har smärta i ryggen.", "clean": "patienten har smärta i ryggen."}
+{"noisy": "ingen förändring i andning.", "clean": "ingen förändring i andningen."}
+{"noisy": "blodtryck hundrafyrtio över nittio.", "clean": "blodtrycket är hundrafyrtio över nittio."}
+{"noisy": "puls snabb och oregelbunden.", "clean": "pulsen är snabb och oregelbunden."}
+{"noisy": "ekg visade förmaksflimer.", "clean": "ekg visade förmaksflimmer."}
+{"noisy": "patient har tagit antibiotoka.", "clean": "patienten har tagit antibiotika."}
+{"noisy": "ingen illamånde idag.", "clean": "ingen illamående idag."}
+{"noisy": "temp 38 komma tre grader.", "clean": "temp 38,3 grader."}
+{"noisy": "blodprovet visar förhöjt crb.", "clean": "blodprovet visar förhöjt crp."}
+{"noisy": "patient känner sig lite bättre.", "clean": "patienten känner sig lite bättre."}
+{"noisy": "ingen kräkning observerad.", "clean": "ingen kräkning observerad."}
+{"noisy": "urin klar och ljus.", "clean": "urinen är klar och ljus."}
+{"noisy": "leverprover normala.", "clean": "leverproverna är normala."}
+{"noisy": "ekg utan tecken på ischemi.", "clean": "ekg utan tecken på ischemi."}
+{"noisy": "patient klagar över yrsel.", "clean": "patienten klagar över yrsel."}
+{"noisy": "andningen är lätt ansträgd.", "clean": "andningen är lätt ansträngd."}
+{"noisy": "ct thorax visade ingen vätska.", "clean": "ct thorax visade ingen vätska."}
+{"noisy": "ingen smärta vid palpation.", "clean": "ingen smärta vid palpation."}
+{"noisy": "patient har svårt att sova.", "clean": "patienten har svårt att sova."}
+{"noisy": "blodtrycket stabilt under natt.", "clean": "blodtrycket stabilt under natten."}
+{"noisy": "febern steg i morse.", "clean": "febern steg i morse."}
+{"noisy": "ingen frossa rapporterad.", "clean": "ingen frossa rapporterad."}
+{"noisy": "patient nekar illamånde.", "clean": "patienten nekar illamående."}
+{"noisy": "puls regelbunden och stark.", "clean": "pulsen är regelbunden och stark."}
+{"noisy": "ekg med lätt avvikelse.", "clean": "ekg med lätt avvikelse."}
+{"noisy": "patient sover oroligt.", "clean": "patienten sover oroligt."}
+{"noisy": "ingen svulland i benen.", "clean": "ingen svullnad i benen."}
+{"noisy": "patient äter bra och dricker väl.", "clean": "patienten äter bra och dricker väl."}
+{"noisy": "temp 37 komma fyra grader.", "clean": "temp 37,4 grader."}
+{"noisy": "patient har tagit sin medicin i morse.", "clean": "patienten har tagit sin medicin i morse."}
+{"noisy": "ingen andningspåverkan.", "clean": "ingen andningspåverkan."}
+{"noisy": "blodtryck 120 över 70.", "clean": "blodtrycket är 120/70."}
+{"noisy": "patient klagar på värk i benet.", "clean": "patienten klagar på värk i benet."}
+{"noisy": "ekg visar sinus rytm.", "clean": "ekg visar sinusrytm."}
+{"noisy": "ct buk utan avvikelse.", "clean": "ct buk utan avvikelse."}
+{"noisy": "blodprover visar normala värden.", "clean": "blodproverna visar normala värden."}
+{"noisy": "patient trött efter nattskift.", "clean": "patienten är trött efter nattskiftet."}
+{"noisy": "ingen hosta just nu.", "clean": "ingen hosta just nu."}
+{"noisy": "temp 36 komma 8 grader.", "clean": "temp 36,8 grader."}
+{"noisy": "puls 85 per minut.", "clean": "pulsen är 85 per minut."}
+{"noisy": "blodtryck 130 över 80.", "clean": "blodtrycket är 130/80."}
+{"noisy": "patient äter enalapril.", "clean": "patienten äter enalapril."}
+{"noisy": "ingen allergi känd.", "clean": "ingen känd allergi."}
+{"noisy": "patient beskriver smärta i nacken.", "clean": "patienten beskriver smärta i nacken."}
+{"noisy": "ekg visar inga patologiska fynd.", "clean": "ekg visar inga patologiska fynd."}
+{"noisy": "leverprover lätt förhöjda.", "clean": "leverproverna lätt förhöjda."}
+{"noisy": "patient klagar över huvudvärk.", "clean": "patienten klagar över huvudvärk."}
+{"noisy": "ingen feber mätt i morse.", "clean": "ingen feber mätt i morse."}
+{"noisy": "puls jämn och regelbunden.", "clean": "pulsen jämn och regelbunden."}
+{"noisy": "ct thorax visar inga förändringar.", "clean": "ct thorax visar inga förändringar."}
+{"noisy": "ingen svettning under natten.", "clean": "ingen svettning under natten."}
+{"noisy": "patient sover bättre nu.", "clean": "patienten sover bättre nu."}
+{"noisy": "blodtrycket något lågt.", "clean": "blodtrycket något lågt."}
+{"noisy": "ekg visade normal sinusrytm.", "clean": "ekg visade normal sinusrytm."}
+{"noisy": "temp 37 komma noll grader.", "clean": "temp 37,0 grader."}
+{"noisy": "ingen illamånde idag.", "clean": "ingen illamående idag."}
+{"noisy": "patient klagar på ont i bröstet.", "clean": "patienten klagar på ont i bröstet."}
+{"noisy": "andning normal utan ljud.", "clean": "andningen normal utan ljud."}
+{"noisy": "ingen svullnad i foten.", "clean": "ingen svullnad i foten."}
+{"noisy": "blodtryck stabilt under dagen.", "clean": "blodtrycket stabilt under dagen."}
+{"noisy": "puls normal frekvens.", "clean": "pulsen normal frekvens."}
+{"noisy": "ekg visar lätt takykardi.", "clean": "ekg visar lätt takykardi."}
+{"noisy": "patient beskriver trötthet.", "clean": "patienten beskriver trötthet."}
+{"noisy": "ingen illamående på morgonen.", "clean": "ingen illamående på morgonen."}
+{"noisy": "ct buk visar inga förändringar.", "clean": "ct buk visar inga förändringar."}
+{"noisy": "temp 36 komma nio grader.", "clean": "temp 36,9 grader."}
+{"noisy": "blodtryck normalt.", "clean": "blodtrycket normalt."}
+{"noisy": "puls regelbunden rytm.", "clean": "pulsen regelbunden rytm."}
+{"noisy": "patient har ont i vänster ben.", "clean": "patienten har ont i vänster ben."}
+{"noisy": "ingen feber senaste dygnet.", "clean": "ingen feber senaste dygnet."}
+{"noisy": "andning lätt ansträngd.", "clean": "andningen lätt ansträngd."}
+{"noisy": "ekg utan patologiska fynd.", "clean": "ekg utan patologiska fynd."}
+{"noisy": "patient trött men vaken.", "clean": "patienten trött men vaken."}
+{"noisy": "blodprover normala.", "clean": "blodproverna normala."}
+{"noisy": "ingen illamående eller kräkning.", "clean": "ingen illamående eller kräkning."}
+{"noisy": "temp 38 komma 1 grader.", "clean": "temp 38,1 grader."}
+{"noisy": "patient klagar över smärta i magen.", "clean": "patienten klagar över smärta i magen."}
+{"noisy": "puls 92 per minut.", "clean": "pulsen är 92 per minut."}
+{"noisy": "ct thorax utan patologi.", "clean": "ct thorax utan patologi."}
+{"noisy": "ingen dyspne vid vila.", "clean": "ingen dyspné vid vila."}
+{"noisy": "blodtryck 135 över 85.", "clean": "blodtrycket är 135/85."}
+{"noisy": "patient äter blodtrycksmedicin.", "clean": "patienten äter blodtrycksmedicin."}
+{"noisy": "ingen allergi mot antibiotika.", "clean": "ingen allergi mot antibiotika."}
+{"noisy": "ekg visade lätt avvikelse.", "clean": "ekg visade lätt avvikelse."}
+{"noisy": "temp 37 komma fem grader.", "clean": "temp 37,5 grader."}
+{"noisy": "patient klagar på illamånde.", "clean": "patienten klagar på illamående."}
+{"noisy": "blodprover visar lätt förhöjt crp.", "clean": "blodproverna visar lätt förhöjt crp."}
+{"noisy": "ingen feber vid mätning.", "clean": "ingen feber vid mätning."}
+{"noisy": "andning lugn och regelbunden.", "clean": "andningen lugn och regelbunden."}
+{"noisy": "patient sover gott.", "clean": "patienten sover gott."}
+{"noisy": "ct buk visar fri gas.", "clean": "ct buk visar fri gas."}
+{"noisy": "blodtryck 110 över 70.", "clean": "blodtrycket är 110/70."}
+{"noisy": "puls 78 regelbunden.", "clean": "pulsen är 78 regelbunden."}
+{"noisy": "ekg visar normal rytm.", "clean": "ekg visar normal rytm."}
+{"noisy": "temp 37 komma 6 grader.", "clean": "temp 37,6 grader."}
+{"noisy": "patient känner sig piggare idag.", "clean": "patienten känner sig piggare idag."}
+{"noisy": "ingen ny feber noteras.", "clean": "ingen ny feber noteras."}
+{"noisy": "blodprover visar ingen infektion.", "clean": "blodproverna visar ingen infektion."}
+{"noisy": "patient klagar på svaghet i benen.", "clean": "patienten klagar på svaghet i benen."}
+{"noisy": "ingen svullnad observerad.", "clean": "ingen svullnad observerad."}
+{"noisy": "temp 36 komma sju grader.", "clean": "temp 36,7 grader."}
+{"noisy": "blodtrycket normalt.", "clean": "blodtrycket normalt."}
+{"noisy": "ekg utan avvikelse.", "clean": "ekg utan avvikelse."}
+{"noisy": "patient sover lugnt och tryggt.", "clean": "patienten sover lugnt och tryggt."}
+{"noisy": "ingen smärta i vila.", "clean": "ingen smärta i vila."}
+{"noisy": "patientn har haft feber och hosta sedan igår kväll.", "clean": "patienten har haft feber och hosta sedan igår kväll."}
+{"noisy": "blodtryck 130 över 75 vid ankomst.", "clean": "blodtrycket är 130 över 75 vid ankomst."}
+{"noisy": "ekg visade inga tecken på ischemi.", "clean": "ekg visade inga tecken på ischemi."}
+{"noisy": "temp 37 komma nio grader vid mätning.", "clean": "temp 37,9 grader vid mätning."}
+{"noisy": "patient klagar över yrsel när hon reser sig upp.", "clean": "patienten klagar över yrsel när hon reser sig upp."}
+{"noisy": "ingen allergi mot läkemedel enligt journalen.", "clean": "ingen allergi mot läkemedel enligt journalen."}
+{"noisy": "blodsocker värde 8 komma 4 mmol per liter.", "clean": "blodsockervärde 8,4 mmol per liter."}
+{"noisy": "andningen jämn och lugn.", "clean": "andningen jämn och lugn."}
+{"noisy": "leverprover lätt förhöjda jämfört med tidigare.", "clean": "leverproverna lätt förhöjda jämfört med tidigare."}
+{"noisy": "patient beskriver huvudvärk och trötthet.", "clean": "patienten beskriver huvudvärk och trötthet."}
+{"noisy": "ct buk utan tecken på patologi.", "clean": "ct buk utan tecken på patologi."}
+{"noisy": "ingen feber under natten.", "clean": "ingen feber under natten."}
+{"noisy": "puls 90 slag per minut.", "clean": "pulsen är 90 slag per minut."}
+{"noisy": "patient sover gott och vaknar utvilad.", "clean": "patienten sover gott och vaknar utvilad."}
+{"noisy": "blodgas visar lätt alkalos.", "clean": "blodgasen visar lätt alkalos."}
+{"noisy": "ekg visar sinusrytmm.", "clean": "ekg visar sinusrytm."}
+{"noisy": "patient äter blodtrycksmedicn dagligen.", "clean": "patienten äter blodtrycksmedicin dagligen."}
+{"noisy": "temp normal vid kontroll.", "clean": "temperaturen normal vid kontroll."}
+{"noisy": "ingen illamånde rapporterat.", "clean": "ingen illamående rapporterat."}
+{"noisy": "patient går med rullator i hemmet.", "clean": "patienten går med rullator i hemmet."}
+{"noisy": "urinprovet negativt för nitrit.", "clean": "urinprovet negativt för nitrit."}
+{"noisy": "ct thorax utan förändringar.", "clean": "ct thorax utan förändringar."}
+{"noisy": "patient trött men orienterad.", "clean": "patienten trött men orienterad."}
+{"noisy": "blodtrycket stabilt över dagen.", "clean": "blodtrycket stabilt över dagen."}
+{"noisy": "ekg visar lätt takykardi.", "clean": "ekg visar lätt takykardi."}
+{"noisy": "temp 38 komma två grader.", "clean": "temp 38,2 grader."}
+{"noisy": "patient har tagit alvedon hemma.", "clean": "patienten har tagit alvedon hemma."}
+{"noisy": "ingen hosta just nu.", "clean": "ingen hosta just nu."}
+{"noisy": "blodprover visar normala värden.", "clean": "blodproverna visar normala värden."}
+{"noisy": "puls 85 regelbunden.", "clean": "pulsen 85 regelbunden."}
+{"noisy": "patient klagar över värk i axeln.", "clean": "patienten klagar över värk i axeln."}
+{"noisy": "ingen andningspåverkan observerad.", "clean": "ingen andningspåverkan observerad."}
+{"noisy": "temp 37 komma 1 grader.", "clean": "temp 37,1 grader."}
+{"noisy": "ekg utan patologiska fynd.", "clean": "ekg utan patologiska fynd."}
+{"noisy": "blodtrycket 140 över 85.", "clean": "blodtrycket 140 över 85."}
+{"noisy": "patient äter enalapril och metformin.", "clean": "patienten äter enalapril och metformin."}
+{"noisy": "ingen svullnad i benen.", "clean": "ingen svullnad i benen."}
+{"noisy": "ct hjärna utan blödning.", "clean": "ct hjärna utan blödning."}
+{"noisy": "blodprover lätt förhöjt crp.", "clean": "blodproverna lätt förhöjt crp."}
+{"noisy": "patient har huvudvärk sedan i morse.", "clean": "patienten har huvudvärk sedan i morse."}
+{"noisy": "ingen illamående eller kräkning idag.", "clean": "ingen illamående eller kräkning idag."}
+{"noisy": "temp 36 komma sju grader.", "clean": "temp 36,7 grader."}
+{"noisy": "puls 88 per minut.", "clean": "pulsen är 88 per minut."}
+{"noisy": "ekg visade normala värden.", "clean": "ekg visade normala värden."}
+{"noisy": "patient känner sig bättre idag.", "clean": "patienten känner sig bättre idag."}
+{"noisy": "ingen feber på morgonen.", "clean": "ingen feber på morgonen."}
+{"noisy": "blodtryck 125 över 70.", "clean": "blodtrycket 125 över 70."}
+{"noisy": "temp 37 komma 5 grader.", "clean": "temp 37,5 grader."}
+{"noisy": "patient nekar bröstsmärta och andnöd.", "clean": "patienten nekar bröstsmärta och andnöd."}
+{"noisy": "ekg visar lätt st-sänkning i avl ii.", "clean": "ekg visar lätt st-sänkning i avl ii."}
+{"noisy": "ingen nytillkommen smärta.", "clean": "ingen nytillkommen smärta."}
+{"noisy": "patient äter frukost utan problem.", "clean": "patienten äter frukost utan problem."}
+{"noisy": "andningen normal och utan biljud.", "clean": "andningen normal och utan biljud."}
+{"noisy": "temp 36 komma nio grader.", "clean": "temp 36,9 grader."}
+{"noisy": "patient klagar på värk i knäet.", "clean": "patienten klagar på värk i knäet."}
+{"noisy": "blodtryck 130 över 80.", "clean": "blodtrycket 130 över 80."}
+{"noisy": "ingen feber mätt idag.", "clean": "ingen feber mätt idag."}
+{"noisy": "puls 84 regelbunden.", "clean": "pulsen 84 regelbunden."}
+{"noisy": "ekg visar sinusrytm och inga avvikelser.", "clean": "ekg visar sinusrytm och inga avvikelser."}
+{"noisy": "patient sover gott under natten.", "clean": "patienten sover gott under natten."}
+{"noisy": "temp normal vid kontroll.", "clean": "temperaturen normal vid kontroll."}
+{"noisy": "blodprover normala enligt lab.", "clean": "blodproverna normala enligt lab."}
+{"noisy": "ingen hosta på morgonen.", "clean": "ingen hosta på morgonen."}
+{"noisy": "ct buk visar ingen patologi.", "clean": "ct buk visar ingen patologi."}
+{"noisy": "patient mår bättre idag.", "clean": "patienten mår bättre idag."}
+{"noisy": "blodtryck stabilt vid upprepade mätningar.", "clean": "blodtrycket stabilt vid upprepade mätningar."}
+{"noisy": "ingen illamående eller kräkning senaste dygnet.", "clean": "ingen illamående eller kräkning senaste dygnet."}
+{"noisy": "puls 76 per minut.", "clean": "pulsen 76 per minut."}
+{"noisy": "ekg visar lätt avvikelse men oförändrat från tidigare.", "clean": "ekg visar lätt avvikelse men oförändrat från tidigare."}
+{"noisy": "patient berättar att hon haft ont i magen sedan igår kväll.", "clean": "patienten berättar att hon haft ont i magen sedan igår kväll."}
+{"noisy": "ingen feber men känner sig trött och svag.", "clean": "ingen feber men känner sig trött och svag."}
+{"noisy": "blodtrycket något förhöjt på morgonen men normalt nu.", "clean": "blodtrycket något förhöjt på morgonen men normalt nu."}
+{"noisy": "patient har tagit antibiotika i två dagar och mår bättre.", "clean": "patienten har tagit antibiotika i två dagar och mår bättre."}
+{"noisy": "temp 37 komma åtta grader, puls 90 per minut.", "clean": "temp 37,8 grader, puls 90 per minut."}
+{"noisy": "ingen smärta längre men viss trötthet kvarstår.", "clean": "ingen smärta längre men viss trötthet kvarstår."}
+{"noisy": "ekg visade normal rytm, inga tecken på ischemi.", "clean": "ekg visade normal rytm, inga tecken på ischemi."}
+{"noisy": "patient beskriver yrsel och illamående sedan imorse.", "clean": "patienten beskriver yrsel och illamående sedan imorse."}
+{"noisy": "blodtrycket 125 över 80, puls 85, temp normal.", "clean": "blodtrycket 125 över 80, puls 85, temperaturen normal."}
+{"noisy": "ct buk utan tecken på fri vätska eller gas.", "clean": "ct buk utan tecken på fri vätska eller gas."}
+{"noisy": "ingen andningspåverkan, saturation 98 procent.", "clean": "ingen andningspåverkan, saturation 98 procent."}
+{"noisy": "patient äter normalt, sover bättre och mår bra.", "clean": "patienten äter normalt, sover bättre och mår bra."}
+{"noisy": "blodprover visar ingen infektion, leverstatus normalt.", "clean": "blodproverna visar ingen infektion, leverstatus normalt."}
+{"noisy": "temp 38 komma fyra grader, puls 95, blodtryck stabilt.", "clean": "temp 38,4 grader, puls 95, blodtrycket stabilt."}
+{"noisy": "ingen ny feber, patient vaken och orienterad.", "clean": "ingen ny feber, patienten vaken och orienterad."}
+{"noisy": "andningen normal, inga biljud hörs, patient opåverkad.", "clean": "andningen normal, inga biljud hörs, patienten opåverkad."}
+{"noisy": "ct thorax visar inga embolier eller vätskeansamlingar.", "clean": "ct thorax visar inga embolier eller vätskeansamlingar."}
+{"noisy": "patient nekar bröstsmärta, illamående eller andnöd.", "clean": "patienten nekar bröstsmärta, illamående eller andnöd."}
+{"noisy": "blodprover normala, ekg utan avvikelse, temp normal.", "clean": "blodproverna normala, ekg utan avvikelse, temperaturen normal."}
+{"noisy": "ingen hosta, ingen feber, patient mår bra.", "clean": "ingen hosta, ingen feber, patienten mår bra."}
+{"noisy": "ct hjärna visar ingen blödning, inga infarkter.", "clean": "ct hjärna visar ingen blödning, inga infarkter."}
+{"noisy": "patient klagar över trötthet och värk i kroppen, temp 37 komma 9.", "clean": "patienten klagar över trötthet och värk i kroppen, temp 37,9."}
+{"noisy": "blodtryck 140 över 85, puls 90, ekg visar sinusrytm.", "clean": "blodtrycket 140 över 85, pulsen 90, ekg visar sinusrytm."}
+{"noisy": "ingen feber längre, patient uppegående och pigg.", "clean": "ingen feber längre, patienten uppegående och pigg."}
+{"noisy": "blodprover visar lätt förhöjt crp, annars normala värden.", "clean": "blodproverna visar lätt förhöjt crp, annars normala värden."}
+{"noisy": "patient mår bättre, äter och dricker som vanligt, ingen smärta kvar.", "clean": "patienten mår bättre, äter och dricker som vanligt, ingen smärta kvar."}
+{"noisy": "ct thorax och buk utan patologiska fynd, ekg normalt.", "clean": "ct thorax och buk utan patologiska fynd, ekg normalt."}
+{"noisy": "ingen feber, ingen hosta, ingen andningspåverkan.", "clean": "ingen feber, ingen hosta, ingen andningspåverkan."}
+{"noisy": "patient har huvudvärk och trötthet, temp 37 komma 6 grader.", "clean": "patienten har huvudvärk och trötthet, temp 37,6 grader."}
+{"noisy": "ekg normalt, blodtryck 130 över 80, puls 82 per minut.", "clean": "ekg normalt, blodtrycket 130 över 80, pulsen 82 per minut."}
+{"noisy": "blodprover normala, ct buk utan patologi, patient mår bra.", "clean": "blodproverna normala, ct buk utan patologi, patienten mår bra."}
+{"noisy": "ingen illamående, ingen kräkning, patient sover gott.", "clean": "ingen illamående, ingen kräkning, patienten sover gott."}
+{"noisy": "patietnen har haft ont i magen sen tre dagar och beskriver att det blivit värre idag.", "clean": "patienten har haft ont i magen sedan tre dagar och beskriver att det blivit värre idag."}
+{"noisy": "blodtrycket låg på 145 över 95 imorse, nu något lägre vid kontroll.", "clean": "blodtrycket låg på 145 över 95 imorse, nu något lägre vid kontroll."}
+{"noisy": "ct buk vissade fri vätska runt levern men ingen tydlig patologi.", "clean": "ct buk visade fri vätska runt levern men ingen tydlig patologi."}
+{"noisy": "patient uppger illamånde och yrsel efter att ha tagit medicinen.", "clean": "patienten uppger illamående och yrsel efter att ha tagit medicinen."}
+{"noisy": "temp var 38 komma nio grader och patienten klagar på huvudverk.", "clean": "temperaturen var 38,9 grader och patienten klagar på huvudvärk."}
+{"noisy": "ingen kräkning men patient har känt sig tröt och matt under dagen.", "clean": "ingen kräkning men patienten har känt sig trött och matt under dagen."}
+{"noisy": "leverprover något stegrde jämfört med tidigare prover.", "clean": "leverproverna något stegrade jämfört med tidigare prover."}
+{"noisy": "ekg visar lätt takykardi men annars normala värden.", "clean": "ekg visar lätt takykardi men annars normala värden."}
+{"noisy": "patient har varit hemma i tre dagar med feber och hosta, söker nu pga försämring.", "clean": "patienten har varit hemma i tre dagar med feber och hosta, söker nu på grund av försämring."}
+{"noisy": "andning något ansträgd, saturation 94 procent på luft.", "clean": "andningen något ansträngd, saturation 94 procent på luft."}
+{"noisy": "ingen allergi känd, patient äter blodtrycksmediciner dagligen.", "clean": "ingen känd allergi, patienten äter blodtrycksmediciner dagligen."}
+{"noisy": "puls 100 slag per minut, regelbunden rytm, inga blåsljud.", "clean": "pulsen 100 slag per minut, regelbunden rytm, inga blåsljud."}
+{"noisy": "patienten berättar att smärtan började plötslig igår kväll.", "clean": "patienten berättar att smärtan började plötsligt igår kväll."}
+{"noisy": "ct thorax utan tecken på emboli, inga pleuravätskor syns.", "clean": "ct thorax utan tecken på emboli, inga pleuravätskor syns."}
+{"noisy": "blodprover visar lätt förhöjt crb och sänka, i övrigt normala.", "clean": "blodproverna visar lätt förhöjt crp och sänka, i övrigt normala."}
+{"noisy": "patient nekar bröstsmärta och andningssvårigher.", "clean": "patienten nekar bröstsmärta och andningssvårigheter."}
+{"noisy": "temp 37 komma åtta grader, patient svettas lätt.", "clean": "temp 37,8 grader, patienten svettas lätt."}
+{"noisy": "ingen hosta just nu men patient känner tryck över bröstet.", "clean": "ingen hosta just nu men patienten känner tryck över bröstet."}
+{"noisy": "ekg visar normala värden, jämför med tidigare oförändrat.", "clean": "ekg visar normala värden, jämfört med tidigare oförändrat."}
+{"noisy": "blodtrycket stabilt under dagen, patient mår bra.", "clean": "blodtrycket stabilt under dagen, patienten mår bra."}
+{"noisy": "ingen illamånde, ingen kräkning, aptiten god.", "clean": "ingen illamående, ingen kräkning, aptiten god."}
+{"noisy": "puls 84 per minut, jämn och regelbunden.", "clean": "pulsen 84 per minut, jämn och regelbunden."}
+{"noisy": "patient uppger dommningskänsla i fingrarna på höger hand.", "clean": "patienten uppger domningskänsla i fingrarna på höger hand."}
+{"noisy": "ingen ny feber sedan igår, temp nu 36 komma sju grader.", "clean": "ingen ny feber sedan igår, temp nu 36,7 grader."}
+{"noisy": "blodtrycket 128 över 75, puls 80, patient stabil.", "clean": "blodtrycket 128 över 75, pulsen 80, patienten stabil."}
+{"noisy": "ekg utan patologiska fynd, blodgas normal.", "clean": "ekg utan patologiska fynd, blodgasen normal."}
+{"noisy": "patient klagar över trötthet, ingen yrsel eller illamående.", "clean": "patienten klagar över trötthet, ingen yrsel eller illamående."}
+{"noisy": "temp 37 komma noll grader, ingen frossa noteras.", "clean": "temp 37,0 grader, ingen frossa noteras."}
+{"noisy": "ingen smärta längre, patient piggare idag.", "clean": "ingen smärta längre, patienten piggare idag."}
+{"noisy": "leverstatus något förhöjt alat, i övrigt normalt.", "clean": "leverstatus något förhöjt alat, i övrigt normalt."}
+{"noisy": "patient berättar att smärtan kommer och går, mest vid rörelse.", "clean": "patienten berättar att smärtan kommer och går, mest vid rörelse."}
+{"noisy": "blodprover normala, ekg oförändrat, patient vaken och orienterad.", "clean": "blodproverna normala, ekg oförändrat, patienten vaken och orienterad."}
+{"noisy": "ingen feber idag, aptiten bättre än igår.", "clean": "ingen feber idag, aptiten bättre än igår."}
+{"noisy": "andning lugn, inga biljud hörs vid auskultation.", "clean": "andningen lugn, inga biljud hörs vid auskultation."}
+{"noisy": "ct hjärna visar ingen blödning eller infarkt.", "clean": "ct hjärna visar ingen blödning eller infarkt."}
+{"noisy": "blodtrycket normalt, pulsen 78, temp 36 komma 9.", "clean": "blodtrycket normalt, pulsen 78, temp 36,9."}
+{"noisy": "patient mår bättre idag och kan äta och dricka normalt.", "clean": "patienten mår bättre idag och kan äta och dricka normalt."}
+{"noisy": "ingen illamående, patient sover bra under natten.", "clean": "ingen illamående, patienten sover bra under natten."}
+{"noisy": "ekg visar sinus rytm, inga patologiska fynd.", "clean": "ekg visar sinusrytm, inga patologiska fynd."}
+{"noisy": "blodtrycket något lågt men patient symtomfri.", "clean": "blodtrycket något lågt men patienten symtomfri."}
+{"noisy": "ingen ny feber eller smärta, patient vaken och pratar obehindrat.", "clean": "ingen ny feber eller smärta, patienten vaken och pratar obehindrat."}
+{"noisy": "ct thorax visar inga förändringar, inga vätskor i pleura.", "clean": "ct thorax visar inga förändringar, inga vätskor i pleura."}
+{"noisy": "patient berättar att hon känt tryck över bröstet men ingen smärta.", "clean": "patienten berättar att hon känt tryck över bröstet men ingen smärta."}
+{"noisy": "blodprover visar förhöjt crp 45, annars inom normalgräns.", "clean": "blodproverna visar förhöjt crp 45, annars inom normalgräns."}
+{"noisy": "ingen andnöd, ingen hosta, patient sitter upp och pratar.", "clean": "ingen andnöd, ingen hosta, patienten sitter upp och pratar."}
+{"noisy": "temp 38 komma tre grader, patient svettig och varm.", "clean": "temp 38,3 grader, patienten svettig och varm."}
+{"noisy": "ekg utan ischemiska förändrinar, rytmen regelbunden.", "clean": "ekg utan ischemiska förändringar, rytmen regelbunden."}
+{"noisy": "blodtryck 135 över 85, pulsen 88, temp 37 komma 5.", "clean": "blodtrycket 135 över 85, pulsen 88, temp 37,5."}
+{"noisy": "patient nekar yrsel men känner sig trött och matt.", "clean": "patienten nekar yrsel men känner sig trött och matt."}
+{"noisy": "ingen svullnad i benen, huden varm och torr.", "clean": "ingen svullnad i benen, huden varm och torr."}
+{"noisy": "leverprover lätt stegrade, bilirubin normalt.", "clean": "leverproverna lätt stegrade, bilirubin normalt."}
+{"noisy": "patient berättar att symtomen börjat i torsdags, ingen förbättring.", "clean": "patienten berättar att symtomen började i torsdags, ingen förbättring."}
+{"noisy": "temp 38 komma noll, puls 90, blodtryck stabilt.", "clean": "temp 38,0, pulsen 90, blodtrycket stabilt."}
+{"noisy": "ingen smärta längre, patient vill hem idag.", "clean": "ingen smärta längre, patienten vill hem idag."}
+{"noisy": "ct buk visar ingen fri gas, ingen vätska, inga förändringar.", "clean": "ct buk visar ingen fri gas, ingen vätska, inga förändringar."}
+{"noisy": "patient mår bra, äter lunch utan problem, ingen illamående.", "clean": "patienten mår bra, äter lunch utan problem, ingen illamående."}
+{"noisy": "blodtrycket 125 över 70, puls 76, temp 36 komma 8 grader.", "clean": "blodtrycket 125 över 70, pulsen 76, temp 36,8 grader."}
+{"noisy": "ingen frossa, patient pigg och opåverkad.", "clean": "ingen frossa, patienten pigg och opåverkad."}
+{"noisy": "ekg visar normal rytm, inga avvikelser jämfört med tidigare.", "clean": "ekg visar normal rytm, inga avvikelser jämfört med tidigare."}
+{"noisy": "blodprover visar lätta leverstegringar men normalt crp.", "clean": "blodproverna visar lätta leverstegringar men normalt crp."}
+{"noisy": "ingen feber senaste två dygnen, patienten piggare.", "clean": "ingen feber senaste två dygnen, patienten piggare."}
+{"noisy": "temp 37 komma 9 grader, patient svettas men mår bra.", "clean": "temp 37,9 grader, patienten svettas men mår bra."}
+{"noisy": "puls 95 per minut, jämn rytm, inga blåsljud.", "clean": "pulsen 95 per minut, jämn rytm, inga blåsljud."}
+{"noisy": "patient berättar att smärtan ökar vid rörelse men lindras i vila.", "clean": "patienten berättar att smärtan ökar vid rörelse men lindras i vila."}
+{"noisy": "ct thorax visar inga förändringar, inga vätskor, inga embolier.", "clean": "ct thorax visar inga förändringar, inga vätskor, inga embolier."}
+{"noisy": "blodprover normala, urinprov utan fynd, patient stabil.", "clean": "blodproverna normala, urinprov utan fynd, patienten stabil."}
+{"noisy": "ingen feber, andning lugn, patient sover gott.", "clean": "ingen feber, andningen lugn, patienten sover gott."}
+{"noisy": "ekg visar sinusrytm, inga avvikelse, blodtryck normalt.", "clean": "ekg visar sinusrytm, inga avvikelser, blodtrycket normalt."}
+{"noisy": "blodtrycket 120 över 80, puls 85, temp 36 komma 7.", "clean": "blodtrycket 120 över 80, pulsen 85, temp 36,7."}
+{"noisy": "patient pigg, uppegående, äter och dricker som vanligt.", "clean": "patienten pigg, uppegående, äter och dricker som vanligt."}
+{"noisy": "ingen illamående eller kräkning, aptiten god, sover bra.", "clean": "ingen illamående eller kräkning, aptiten god, sover bra."}
+{"noisy": "ct hjärna visar ingen blödning, inga tecken på tumör.", "clean": "ct hjärna visar ingen blödning, inga tecken på tumör."}
+{"noisy": "patient mår bra, blodtrycket stabilt, pulsen normal.", "clean": "patienten mår bra, blodtrycket stabilt, pulsen normal."}
+{"noisy": "ingen feber, patient opåverkad, vitalparametrar stabila.", "clean": "ingen feber, patienten opåverkad, vitalparametrar stabila."}
+{"noisy": "blodprover normala, ekg utan patologiska fynd, patient pigg.", "clean": "blodproverna normala, ekg utan patologiska fynd, patienten pigg."}
+{"noisy": "temp 37 komma 2 grader, patient vaken och orienterad.", "clean": "temp 37,2 grader, patienten vaken och orienterad."}
+{"noisy": "ingen ny smärta, patient sover lugnt, blodtrycket normalt.", "clean": "ingen ny smärta, patienten sover lugnt, blodtrycket normalt."}
+{"noisy": "ekg utan förändringar, ct buk utan patologi, patient mår bra.", "clean": "ekg utan förändringar, ct buk utan patologi, patienten mår bra."}
+{"noisy": "blodprover lätt stegrade crp men oförändrat från igår.", "clean": "blodproverna lätt stegrade crp men oförändrat från igår."}
+{"noisy": "patient berättar att hon känner sig piggare, ingen yrsel kvar.", "clean": "patienten berättar att hon känner sig piggare, ingen yrsel kvar."}
+{"noisy": "noisy", "clean": "clean"}
+{"noisy": "patienet kom in igår kväll med feber och hosta utan slemm.", "clean": "patienten kom in igår kväll med feber och hosta utan slem."}
+{"noisy": "blodtrycket va högt vid ankomst men har normaliserats under natten.", "clean": "blodtrycket var högt vid ankomst men har normaliserats under natten."}
+{"noisy": "ekg visar sinusrytm utan tecken på ischemmi.", "clean": "ekg visar sinusrytm utan tecken på ischemi."}
+{"noisy": "patient klagar över huvudverk och trötthett sedan imorse.", "clean": "patienten klagar över huvudvärk och trötthet sedan imorse."}
+{"noisy": "ingen illamånde men viss yrsel kvarstår.", "clean": "ingen illamående men viss yrsel kvarstår."}
+{"noisy": "ct thorax utan patoligi men visar gamla ärrförändringar.", "clean": "ct thorax utan patologi men visar gamla ärrförändringar."}
+{"noisy": "blodprovet visar förhöjt crp och sänka, annars normala värden.", "clean": "blodprovet visar förhöjt crp och sänka, annars normala värden."}
+{"noisy": "patien har haft ont i magen sen i måndags kväll.", "clean": "patienten har haft ont i magen sedan i måndags kväll."}
+{"noisy": "ingen frossa men känner sig matt och svag.", "clean": "ingen frossa men känner sig matt och svag."}
+{"noisy": "blodtrycket 135/80, puls 90, temp 37 komma 9 grader.", "clean": "blodtrycket 135/80, pulsen 90, temperaturen 37,9 grader."}
+{"noisy": "patient sover oroligt på natten och vaknar ofta.", "clean": "patienten sover oroligt på natten och vaknar ofta."}
+{"noisy": "ekg visade lätt st sänkning men ej patologisk.", "clean": "ekg visade lätt st-sänkning men ej patologisk."}
+{"noisy": "leverprover lätt stegrde alat, övrigt normalt.", "clean": "leverproverna lätt stegrade alat, övrigt normalt."}
+{"noisy": "patient berättar att hon har smärta i höger sida av magen.", "clean": "patienten berättar att hon har smärta i höger sida av magen."}
+{"noisy": "ingen ny feber, patient mår bra och äter normalt.", "clean": "ingen ny feber, patienten mår bra och äter normalt."}
+{"noisy": "blodtrycket stabilt under dagen, puls regelbunden.", "clean": "blodtrycket stabilt under dagen, pulsen regelbunden."}
+{"noisy": "patient äter metformn och enalapril dagligen.", "clean": "patienten äter metformin och enalapril dagligen."}
+{"noisy": "ingen andnöd eller hosta, andningen lugn.", "clean": "ingen andnöd eller hosta, andningen lugn."}
+{"noisy": "temp 38 komma 4 grader, patient svettas lätt.", "clean": "temperaturen 38,4 grader, patienten svettas lätt."}
+{"noisy": "ct buk visar ingen fri gas eller vätska, inga tecken på inflammation.", "clean": "ct buk visar ingen fri gas eller vätska, inga tecken på inflammation."}
+{"noisy": "blodprover normala, ekg oförändrat, patient pigg och vaken.", "clean": "blodproverna normala, ekg oförändrat, patienten pigg och vaken."}
+{"noisy": "ingen illamånde, aptiten god, sover bättre än igår.", "clean": "ingen illamående, aptiten god, sover bättre än igår."}
+{"noisy": "patient berättar att yrseln kom plötsligt under dagen.", "clean": "patienten berättar att yrseln kom plötsligt under dagen."}
+{"noisy": "ingen feber längre, patient uppegående och opåverkad.", "clean": "ingen feber längre, patienten uppegående och opåverkad."}
+{"noisy": "blodtrycket 120/75, puls 85, temp 36 komma 8 grader.", "clean": "blodtrycket 120/75, pulsen 85, temperaturen 36,8 grader."}
+{"noisy": "ekg visar normala värden, inga förändringar jämfört med igår.", "clean": "ekg visar normala värden, inga förändringar jämfört med igår."}
+{"noisy": "ingen hosta, ingen frossa, patient lugn och orienterad.", "clean": "ingen hosta, ingen frossa, patienten lugn och orienterad."}
+{"noisy": "blodprover lätt stegrde crp, ingen leukocytos.", "clean": "blodproverna lätt stegrade crp, ingen leukocytos."}
+{"noisy": "patient klagar över magknip efter maten men ingen kräkning.", "clean": "patienten klagar över magknip efter maten men ingen kräkning."}
+{"noisy": "ct thorax visar inga embolier eller vätskor, allt normalt.", "clean": "ct thorax visar inga embolier eller vätskor, allt normalt."}
+{"noisy": "temp 37 komma 6, blodtryck stabilt, puls normal.", "clean": "temperaturen 37,6, blodtrycket stabilt, pulsen normal."}
+{"noisy": "ingen andningspåverkan, patient pratar obehindrat.", "clean": "ingen andningspåverkan, patienten pratar obehindrat."}
+{"noisy": "blodtrycket något lågt, men patient symtomfri och vaken.", "clean": "blodtrycket något lågt, men patienten symtomfri och vaken."}
+{"noisy": "ingen illamående, patient äter och dricker bra.", "clean": "ingen illamående, patienten äter och dricker bra."}
+{"noisy": "ekg utan patologiska fynd, sinusrytm normal.", "clean": "ekg utan patologiska fynd, sinusrytm normal."}
+{"noisy": "patient berättar att smärtan ökar vid djupandning.", "clean": "patienten berättar att smärtan ökar vid djupandning."}
+{"noisy": "blodtrycket stabilt, pulsen 88, temp 37 komma 5.", "clean": "blodtrycket stabilt, pulsen 88, temperaturen 37,5."}
+{"noisy": "ingen hosta, patient opåverkad och pigg.", "clean": "ingen hosta, patienten opåverkad och pigg."}
+{"noisy": "leverprover normala, bilirubin lätt stegrat.", "clean": "leverproverna normala, bilirubin lätt stegrat."}
+{"noisy": "patient haft feber sen i fredags, ingen förbättring ännu.", "clean": "patienten haft feber sedan i fredags, ingen förbättring ännu."}
+{"noisy": "ingen kräkning, ingen diarré, magen mjuk och oöm.", "clean": "ingen kräkning, ingen diarré, magen mjuk och oöm."}
+{"noisy": "blodtrycket 130 över 80, puls 90, temp normal.", "clean": "blodtrycket 130 över 80, pulsen 90, temperaturen normal."}
+{"noisy": "ekg visar sinusrytm, inga förändringar från tidigare undersökning.", "clean": "ekg visar sinusrytm, inga förändringar från tidigare undersökning."}
+{"noisy": "patient berättar att hon är trött men mår bättre idag.", "clean": "patienten berättar att hon är trött men mår bättre idag."}
+{"noisy": "ingen ny feber, sover gott och äter bra.", "clean": "ingen ny feber, sover gott och äter bra."}
+{"noisy": "ct buk utan tecken på patologi, ingen vätska synlig.", "clean": "ct buk utan tecken på patologi, ingen vätska synlig."}
+{"noisy": "blodprover normala, ekg stabilt, patient pigg.", "clean": "blodproverna normala, ekg stabilt, patienten pigg."}
+{"noisy": "temp 36 komma 9, puls 80, blodtrycket 125 över 75.", "clean": "temperaturen 36,9, pulsen 80, blodtrycket 125 över 75."}
+{"noisy": "ingen illamånde, patient opåverkad.", "clean": "ingen illamående, patienten opåverkad."}
+{"noisy": "patient äter sin medicin regelbundet, ingen biverkning.", "clean": "patienten äter sin medicin regelbundet, ingen biverkning."}
+{"noisy": "blodtrycket normalt, pulsen jämn, temp stabil.", "clean": "blodtrycket normalt, pulsen jämn, temperaturen stabil."}
+{"noisy": "ekg visar normala fynd, patient pigg och glad.", "clean": "ekg visar normala fynd, patienten pigg och glad."}
+{"noisy": "ingen feber, aptiten god, inga besvär rapporterade.", "clean": "ingen feber, aptiten god, inga besvär rapporterade."}
+{"noisy": "ct thorax utan patologi, inga vätskor, inga embolier.", "clean": "ct thorax utan patologi, inga vätskor, inga embolier."}
+{"noisy": "blodprover visar lätt förhöjt alat, övrigt normalt.", "clean": "blodproverna visar lätt förhöjt alat, övrigt normalt."}
+{"noisy": "ingen smärta, patient rör sig obehindrat i sängen.", "clean": "ingen smärta, patienten rör sig obehindrat i sängen."}
+{"noisy": "temp 37 komma 1, puls 82, blodtryck 120 över 70.", "clean": "temperaturen 37,1, pulsen 82, blodtrycket 120 över 70."}
+{"noisy": "ingen hosta längre, patient andas lugnt.", "clean": "ingen hosta längre, patienten andas lugnt."}
+{"noisy": "blodtrycket 130/85, puls 90, temp 37 komma 8.", "clean": "blodtrycket 130/85, pulsen 90, temperaturen 37,8."}
+{"noisy": "patient pigg, vaken, inga klagomål idag.", "clean": "patienten pigg, vaken, inga klagomål idag."}
+{"noisy": "ekg utan avvikelse, ct buk normalt, patient mår bra.", "clean": "ekg utan avvikelse, ct buk normalt, patienten mår bra."}
+{"noisy": "blodtrycket stabilt, pulsen regelbunden, temp normal.", "clean": "blodtrycket stabilt, pulsen regelbunden, temperaturen normal."}
+{"noisy": "ingen feber, ingen hosta, patient lugn och vaken.", "clean": "ingen feber, ingen hosta, patienten lugn och vaken."}
+{"noisy": "leverprover något stegrade men inga symtom.", "clean": "leverproverna något stegrade men inga symtom."}
+{"noisy": "patient beskriver smärta vid rörelse, lindras i vila.", "clean": "patienten beskriver smärta vid rörelse, lindras i vila."}
+{"noisy": "blodtrycket 120/80, puls 88, temp 37 komma 4.", "clean": "blodtrycket 120/80, pulsen 88, temperaturen 37,4."}
+{"noisy": "ingen illamående, patient äter bra, sover gott.", "clean": "ingen illamående, patienten äter bra, sover gott."}
+{"noisy": "ct hjärna utan förändringar, ekg normalt, patient stabil.", "clean": "ct hjärna utan förändringar, ekg normalt, patienten stabil."}
+{"noisy": "blodtrycket normalt, pulsen 76, temp 36 komma 8.", "clean": "blodtrycket normalt, pulsen 76, temperaturen 36,8."}
+{"noisy": "ingen ny feber, patient mår bättre idag.", "clean": "ingen ny feber, patienten mår bättre idag."}
+{"noisy": "patient haft feber igår men normal temp idag.", "clean": "patienten haft feber igår men normal temperatur idag."}
+{"noisy": "ekg visar lätt avvikelse, jämförbart med tidigare mätning.", "clean": "ekg visar lätt avvikelse, jämförbart med tidigare mätning."}
+{"noisy": "blodprover normala, inga infektionstecken.", "clean": "blodproverna normala, inga infektionstecken."}
+{"noisy": "ingen hosta, patient pigg, sover gott på natten.", "clean": "ingen hosta, patienten pigg, sover gott på natten."}
+{"noisy": "temp 36 komma 9, puls 82, blodtryck 125/80.", "clean": "temperaturen 36,9, pulsen 82, blodtrycket 125/80."}
+{"noisy": "blodtrycket stabilt, pulsen jämn, patient orienterad.", "clean": "blodtrycket stabilt, pulsen jämn, patienten orienterad."}
+{"noisy": "ekg visar normal rytm, inga patologiska fynd.", "clean": "ekg visar normal rytm, inga patologiska fynd."}
+{"noisy": "ingen feber längre, aptiten återställd, patient lugn.", "clean": "ingen feber längre, aptiten återställd, patienten lugn."}
+{"noisy": "blodprover normala, ct buk visar ingen vätska.", "clean": "blodproverna normala, ct buk visar ingen vätska."}
+{"noisy": "ingen smärta, patient vaken, andas lugnt.", "clean": "ingen smärta, patienten vaken, andas lugnt."}
+{"noisy": "leverstatus något förhöjt alat, ingen bilirubinstegring.", "clean": "leverstatus något förhöjt alat, ingen bilirubinstegring."}
+{"noisy": "patient mår bra, sover lugnt, inga besvär.", "clean": "patienten mår bra, sover lugnt, inga besvär."}
+{"noisy": "temp 37 komma 3 grader, puls 84, blodtrycket 130 över 80.", "clean": "temperaturen 37,3 grader, pulsen 84, blodtrycket 130 över 80."}
+{"noisy": "blodprover visar ingen infektion, allt inom normala gränser.", "clean": "blodproverna visar ingen infektion, allt inom normala gränser."}
+{"noisy": "ingen illamående, patient pigg, opåverkad vid samtal.", "clean": "ingen illamående, patienten pigg, opåverkad vid samtal."}
+{"noisy": "ct thorax och buk utan patologiska fynd, patient stabil.", "clean": "ct thorax och buk utan patologiska fynd, patienten stabil."}
+{"noisy": "blodtrycket 120/75, puls 85, temp 37 komma 0.", "clean": "blodtrycket 120/75, pulsen 85, temperaturen 37,0."}
+{"noisy": "ingen feber, ingen värk, patient lugn och glad.", "clean": "ingen feber, ingen värk, patienten lugn och glad."}
+{"noisy": "ekg normalt, blodprover normala, patient mår bra.", "clean": "ekg normalt, blodproverna normala, patienten mår bra."}
+{"noisy": "patient säger att det känns bättre nu men fortfarande tröt.", "clean": "patienten säger att det känns bättre nu men fortfarande trött."}
+{"noisy": "ingen ny smärta, men känner sig lite yr när han står upp.", "clean": "ingen ny smärta, men känner sig lite yr när han står upp."}
+{"noisy": "blodtrycket ligger runt 130 över 85, stabilt sedan igår.", "clean": "blodtrycket ligger runt 130 över 85, stabilt sedan igår."}
+{"noisy": "ekg visade svag st höjning men ej signifikant.", "clean": "ekg visade svag st-höjning men ej signifikant."}
+{"noisy": "patient klagar över att det sticker i fingrarna ibland.", "clean": "patienten klagar över att det sticker i fingrarna ibland."}
+{"noisy": "temp 37 komma 8 grader, patient lugn och opåverkad.", "clean": "temperaturen 37,8 grader, patienten lugn och opåverkad."}
+{"noisy": "ingen hosta, ingen feber, men lätt snuva kvar.", "clean": "ingen hosta, ingen feber, men lätt snuva kvar."}
+{"noisy": "blodprover normala, leverstatus inom referens.", "clean": "blodproverna normala, leverstatus inom referens."}
+{"noisy": "patient berättar att han har sovit dåligt senaste nätterna.", "clean": "patienten berättar att han har sovit dåligt senaste nätterna."}
+{"noisy": "ingen kräkning, men lite illamående efter frukost.", "clean": "ingen kräkning, men lite illamående efter frukost."}
+{"noisy": "ct buk utan fynd, inga tecken på vätska eller fri gas.", "clean": "ct buk utan fynd, inga tecken på vätska eller fri gas."}
+{"noisy": "patient uppger smärta i vänster ben vid gång, ej i vila.", "clean": "patienten uppger smärta i vänster ben vid gång, ej i vila."}
+{"noisy": "blodtrycket 125 över 70, puls 78, temp 36 komma 9.", "clean": "blodtrycket 125 över 70, pulsen 78, temperaturen 36,9."}
+{"noisy": "ingen ny feber, patient piggare idag och äter bra.", "clean": "ingen ny feber, patienten piggare idag och äter bra."}
+{"noisy": "ekg utan avvikelse, rytmen regelbunden, oförändrat från tidigare.", "clean": "ekg utan avvikelse, rytmen regelbunden, oförändrat från tidigare."}
+{"noisy": "patient mår bättre, ingen yrsel kvar, aptiten god.", "clean": "patienten mår bättre, ingen yrsel kvar, aptiten god."}
+{"noisy": "blodprover visar lätt förhöjt crp 22, övrigt normalt.", "clean": "blodproverna visar lätt förhöjt crp 22, övrigt normalt."}
+{"noisy": "ingen hosta, ingen andnöd, saturation 97 procent.", "clean": "ingen hosta, ingen andnöd, saturation 97 procent."}
+{"noisy": "temp 37 komma 4 grader, blodtrycket stabilt, puls normal.", "clean": "temperaturen 37,4 grader, blodtrycket stabilt, pulsen normal."}
+{"noisy": "patient berättar att hon känt sig febrig på kvällen men ej mätt temp.", "clean": "patienten berättar att hon känt sig febrig på kvällen men ej mätt temperatur."}
+{"noisy": "blodtrycket 135/85, puls 88, temp 37 komma 6 grader.", "clean": "blodtrycket 135/85, pulsen 88, temperaturen 37,6 grader."}
+{"noisy": "ingen illamående, ingen värk, patient sover gott.", "clean": "ingen illamående, ingen värk, patienten sover gott."}
+{"noisy": "patient säger att det gör ont i ryggen idag.", "clean": "patienten säger att det gör ont i ryggen idag."}
+{"noisy": "ingen feber men känner sig trött.", "clean": "ingen feber men känner sig trött."}
+{"noisy": "blodtrycket 130 över 85, puls 88, temp 37 komma 5.", "clean": "blodtrycket 130 över 85, pulsen 88, temperaturen 37,5."}
+{"noisy": "ekg visar sinus rytm utan patologiska fynd.", "clean": "ekg visar sinusrytm utan patologiska fynd."}
+{"noisy": "patien mår bättre idag, ingen smärta kvar.", "clean": "patienten mår bättre idag, ingen smärta kvar."}
+{"noisy": "ingen hosta, ingen snuva, patient lugn och opåverkad.", "clean": "ingen hosta, ingen snuva, patienten lugn och opåverkad."}
+{"noisy": "blodprover visar lätt förhöjt crb men ingen infektion.", "clean": "blodproverna visar lätt förhöjt crp men ingen infektion."}
+{"noisy": "patient har sovit gott under natten.", "clean": "patienten har sovit gott under natten."}
+{"noisy": "ingen illamående, aptiten god, sover bra.", "clean": "ingen illamående, aptiten god, sover bra."}
+{"noisy": "temp 37 komma 8 grader, patient svettig.", "clean": "temperaturen 37,8 grader, patienten svettig."}
+{"noisy": "blodtrycket stabilt, pulsen 90, temp normal.", "clean": "blodtrycket stabilt, pulsen 90, temperaturen normal."}
+{"noisy": "ingen feber idag, patient piggare än igår.", "clean": "ingen feber idag, patienten piggare än igår."}
+{"noisy": "patient berättar att hon känt sig yr när hon ställer sig upp.", "clean": "patienten berättar att hon känt sig yr när hon ställer sig upp."}
+{"noisy": "ekg visar normala värden, oförändrat från igår.", "clean": "ekg visar normala värden, oförändrat från igår."}
+{"noisy": "ingen andningspåverkan, patient pratar obehindrat.", "clean": "ingen andningspåverkan, patienten pratar obehindrat."}
+{"noisy": "blodtrycket 120 över 70, puls 78, temp 36 komma 8.", "clean": "blodtrycket 120 över 70, pulsen 78, temperaturen 36,8."}
+{"noisy": "patienet äter normalt, ingen illamånde.", "clean": "patienten äter normalt, ingen illamående."}
+{"noisy": "leverprover lätt stegrde alat, övrigt normalt.", "clean": "leverproverna lätt stegrade alat, övrigt normalt."}
+{"noisy": "ingen kräkning, ingen diarré, magen mjuk.", "clean": "ingen kräkning, ingen diarré, magen mjuk."}
+{"noisy": "ct buk utan tecken på fri vätska.", "clean": "ct buk utan tecken på fri vätska."}
+{"noisy": "patient beskriver värk i benet vid gång men ej i vila.", "clean": "patienten beskriver värk i benet vid gång men ej i vila."}
+{"noisy": "ingen ny feber, patient mår bra.", "clean": "ingen ny feber, patienten mår bra."}
+{"noisy": "blodtryck 135 över 85, puls 82, temp 37 komma 6.", "clean": "blodtrycket 135 över 85, pulsen 82, temperaturen 37,6."}
+{"noisy": "ekg normalt, blodprover normala, patient pigg.", "clean": "ekg normalt, blodproverna normala, patienten pigg."}
+{"noisy": "ingen hosta, ingen snuva, ingen andnöd.", "clean": "ingen hosta, ingen snuva, ingen andnöd."}
+{"noisy": "ct thorax visar inga förändringar.", "clean": "ct thorax visar inga förändringar."}
+{"noisy": "ingen illamående, patient mår bättre.", "clean": "ingen illamående, patienten mår bättre."}
+{"noisy": "blodprover visar normalt crp, inga avvikelser.", "clean": "blodproverna visar normalt crp, inga avvikelser."}
+{"noisy": "patient säger att hon har haft feber under natten.", "clean": "patienten säger att hon har haft feber under natten."}
+{"noisy": "ingen andnöd, ingen bröstsmärta.", "clean": "ingen andnöd, ingen bröstsmärta."}
+{"noisy": "blodtrycket stabilt sedan igår, patient opåverkad.", "clean": "blodtrycket stabilt sedan igår, patienten opåverkad."}
+{"noisy": "ekg visar lätt st sänkning, ej patologisk.", "clean": "ekg visar lätt st-sänkning, ej patologisk."}
+{"noisy": "patient beskriver domningar i höger hand.", "clean": "patienten beskriver domningar i höger hand."}
+{"noisy": "temp 36 komma 9 grader, puls 88, blodtryck normalt.", "clean": "temperaturen 36,9 grader, pulsen 88, blodtrycket normalt."}
+{"noisy": "ingen ny smärta, patient sover gott.", "clean": "ingen ny smärta, patienten sover gott."}
+{"noisy": "blodprover normala, leverstatus inom referens.", "clean": "blodproverna normala, leverstatus inom referens."}
+{"noisy": "patient klagar över huvudverk och illamånde.", "clean": "patienten klagar över huvudvärk och illamående."}
+{"noisy": "ingen hosta, andningen lugn, inga biljud.", "clean": "ingen hosta, andningen lugn, inga biljud."}
+{"noisy": "ct hjärna utan tecken på blödning.", "clean": "ct hjärna utan tecken på blödning."}
+{"noisy": "blodtrycket 125 över 70, puls 80, temp 37 komma 2.", "clean": "blodtrycket 125 över 70, pulsen 80, temperaturen 37,2."}
+{"noisy": "ingen feber längre, patient piggare.", "clean": "ingen feber längre, patienten piggare."}
+{"noisy": "patient berättar att hon mår bättre än igår.", "clean": "patienten berättar att hon mår bättre än igår."}
+{"noisy": "ekg normalt, rytmen jämn, ingen förändring.", "clean": "ekg normalt, rytmen jämn, ingen förändring."}
+{"noisy": "blodprover normala, urinprov utan anmärkning.", "clean": "blodproverna normala, urinprov utan anmärkning."}
+{"noisy": "ingen illamående, ingen yrsel, patient stabil.", "clean": "ingen illamående, ingen yrsel, patienten stabil."}
+{"noisy": "temp 37 komma 5, puls 86, blodtryck stabilt.", "clean": "temperaturen 37,5, pulsen 86, blodtrycket stabilt."}
+{"noisy": "ingen ny feber, patient vaken och lugn.", "clean": "ingen ny feber, patienten vaken och lugn."}
+{"noisy": "ekg utan patologiska fynd, blodgas normal.", "clean": "ekg utan patologiska fynd, blodgasen normal."}
+{"noisy": "patient äter lunch utan problem, aptiten god.", "clean": "patienten äter lunch utan problem, aptiten god."}
+{"noisy": "ingen smärta, patient pigg och glad.", "clean": "ingen smärta, patienten pigg och glad."}
+{"noisy": "blodtrycket stabilt, pulsen 84, temp 36 komma 9.", "clean": "blodtrycket stabilt, pulsen 84, temperaturen 36,9."}
+{"noisy": "ingen feber, patient mår bra.", "clean": "ingen feber, patienten mår bra."}
+{"noisy": "ct buk utan patologi, inga tecken på vätska.", "clean": "ct buk utan patologi, inga tecken på vätska."}
+{"noisy": "ingen hosta, ingen snuva, patient pigg.", "clean": "ingen hosta, ingen snuva, patienten pigg."}
+{"noisy": "blodprover normala, inga förändringar.", "clean": "blodproverna normala, inga förändringar."}
+{"noisy": "patient säger att det känns bra idag.", "clean": "patienten säger att det känns bra idag."}
+{"noisy": "ingen ny smärta, ingen illamående.", "clean": "ingen ny smärta, ingen illamående."}
+{"noisy": "ekg visar sinusrytm, inga förändringar.", "clean": "ekg visar sinusrytm, inga förändringar."}
+{"noisy": "blodtrycket 120 över 75, puls 80, temp 37 komma 0.", "clean": "blodtrycket 120 över 75, pulsen 80, temperaturen 37,0."}
+{"noisy": "ingen feber, patient vaken och opåverkad.", "clean": "ingen feber, patienten vaken och opåverkad."}
+{"noisy": "leverstatus normalt, inga tecken på påverkan.", "clean": "leverstatus normalt, inga tecken på påverkan."}
+{"noisy": "patient klagar över yrsel, ingen illamånde.", "clean": "patienten klagar över yrsel, ingen illamående."}
+{"noisy": "ingen hosta längre, patient piggare idag.", "clean": "ingen hosta längre, patienten piggare idag."}
+{"noisy": "blodprover normala, ct thorax utan förändringar.", "clean": "blodproverna normala, ct thorax utan förändringar."}
+{"noisy": "ingen smärta, andningen normal, patient lugn.", "clean": "ingen smärta, andningen normal, patienten lugn."}
+{"noisy": "ct buk utan fri gas, inga vätskor.", "clean": "ct buk utan fri gas, inga vätskor."}
+{"noisy": "ingen illamående, ingen kräkning.", "clean": "ingen illamående, ingen kräkning."}
+{"noisy": "blodtrycket stabilt, puls jämn, temp normal.", "clean": "blodtrycket stabilt, pulsen jämn, temperaturen normal."}
+{"noisy": "patient mår bra, ingen feber längre.", "clean": "patienten mår bra, ingen feber längre."}
+{"noisy": "ekg normalt, inga nya fynd.", "clean": "ekg normalt, inga nya fynd."}
+{"noisy": "ingen värk, ingen feber, patient sover gott.", "clean": "ingen värk, ingen feber, patienten sover gott."}
+{"noisy": "blodprover normala, allt inom referens.", "clean": "blodproverna normala, allt inom referens."}
+{"noisy": "patient säger att hon känner sig bättre idag.", "clean": "patienten säger att hon känner sig bättre idag."}
+{"noisy": "ingen ny feber, aptiten god.", "clean": "ingen ny feber, aptiten god."}
+{"noisy": "temp 37 komma 1, puls 80, blodtryck normalt.", "clean": "temperaturen 37,1, pulsen 80, blodtrycket normalt."}
+{"noisy": "ingen hosta, patient pigg och glad.", "clean": "ingen hosta, patienten pigg och glad."}
+{"noisy": "ct thorax utan patologi, patient stabil.", "clean": "ct thorax utan patologi, patienten stabil."}
+{"noisy": "ingen illamående, ingen kräkning, patient lugn.", "clean": "ingen illamående, ingen kräkning, patienten lugn."}
+{"noisy": "blodprover normala, ekg stabilt, temp normal.", "clean": "blodproverna normala, ekg stabilt, temperaturen normal."}
+{"noisy": "ingen feber, patient opåverkad och pigg.", "clean": "ingen feber, patienten opåverkad och pigg."}
+{"noisy": "ekg utan förändringar, blodtrycket stabilt.", "clean": "ekg utan förändringar, blodtrycket stabilt."}
+{"noisy": "ingen smärta längre, patient vaken och orienterad.", "clean": "ingen smärta längre, patienten vaken och orienterad."}
+{"noisy": "blodprover normala, ingen leukocytos.", "clean": "blodproverna normala, ingen leukocytos."}
+{"noisy": "ingen hosta, ingen snuva, patient lugn.", "clean": "ingen hosta, ingen snuva, patienten lugn."}
+{"noisy": "ct hjärna utan fynd, patient stabil.", "clean": "ct hjärna utan fynd, patienten stabil."}
+{"noisy": "ingen illamående, patient pigg och pratsam.", "clean": "ingen illamående, patienten pigg och pratsam."}
+{"noisy": "blodtrycket normalt, pulsen jämn, temp 36 komma 9.", "clean": "blodtrycket normalt, pulsen jämn, temperaturen 36,9."}
+{"noisy": "ingen feber längre, patient äter bra.", "clean": "ingen feber längre, patienten äter bra."}
+{"noisy": "ekg visar normala fynd, ingen förändring.", "clean": "ekg visar normala fynd, ingen förändring."}
+{"noisy": "patient säger att det känns som vanligt igen.", "clean": "patienten säger att det känns som vanligt igen."}
+{"noisy": "ingen smärta, ingen yrsel, patient mår bra.", "clean": "ingen smärta, ingen yrsel, patienten mår bra."}
+{"noisy": "blodprover normala, inga avvikelser.", "clean": "blodproverna normala, inga avvikelser."}
+{"noisy": "ingen hosta, ingen andnöd, patient pigg.", "clean": "ingen hosta, ingen andnöd, patienten pigg."}
+{"noisy": "ingen feber, patient sover gott.", "clean": "ingen feber, patienten sover gott."}
+{"noisy": "temp 37 komma 0, puls 82, blodtryck stabilt.", "clean": "temperaturen 37,0, pulsen 82, blodtrycket stabilt."}
+{"noisy": "ingen illamående, ingen värk, aptiten god.", "clean": "ingen illamående, ingen värk, aptiten god."}
+{"noisy": "ct thorax utan förändringar, inga vätskor.", "clean": "ct thorax utan förändringar, inga vätskor."}
+{"noisy": "blodtrycket stabilt, pulsen normal, patient lugn.", "clean": "blodtrycket stabilt, pulsen normal, patienten lugn."}
+{"noisy": "ingen hosta längre, ingen feber, patient glad.", "clean": "ingen hosta längre, ingen feber, patienten glad."}
+{"noisy": "patienet inkom med huvudvärk och feber sen i måndas.", "clean": "patienten inkom med huvudvärk och feber sedan i måndags."}
+{"noisy": "blodtryket va 140/95 vid ankomsst.", "clean": "blodtrycket var 140/95 vid ankomst."}
+{"noisy": "ekg visad sinustrymm men med artefakter.", "clean": "ekg visade sinusrytm men med artefakter."}
+{"noisy": "ct thorx utan fri västka eller gas.", "clean": "ct thorax utan fri vätska eller gas."}
+{"noisy": "leverproverna vissr lätt stegrd alat och gt.", "clean": "leverproverna visar lätt stegrad alat och gt."}
+{"noisy": "ingen hosta men nysnigar ofta.", "clean": "ingen hosta men nyser ofta."}
+{"noisy": "puls 98 slagpm, något snabbare än igår.", "clean": "pulsen 98 slag per minut, något snabbare än igår."}
+{"noisy": "ingen illamånde men tår i magen.", "clean": "ingen illamående men tår i magen."}
+{"noisy": "patiten klagar på smärta i höger fotled.", "clean": "patienten klagar på smärta i höger fotled."}
+{"noisy": "blodprover visar lätt höjt crb men övrigt normlt.", "clean": "blodproverna visar lätt höjt crp men övrigt normalt."}
+{"noisy": "ingen ny feber, men känner sig frusen.", "clean": "ingen ny feber, men känner sig frusen."}
+{"noisy": "temp trettiosju komma noll grader, puls åttio.", "clean": "temperaturen 37,0 grader, pulsen 80."}
+{"noisy": "patient mår okay, äter lite men dricker bra.", "clean": "patienten mår okej, äter lite men dricker bra."}
+{"noisy": "ingen andnöd, men säger att andningen känns tung på kvällen.", "clean": "ingen andnöd, men säger att andningen känns tung på kvällen."}
+{"noisy": "blodtycket stabilt, ingen yrsel noterd.", "clean": "blodtrycket stabilt, ingen yrsel noterad."}
+{"noisy": "ekg normalt, men elektroderna satt löst först.", "clean": "ekg normalt, men elektroderna satt löst först."}
+{"noisy": "patien sover oroligt, vaknar flera gånger per natt.", "clean": "patienten sover oroligt, vaknar flera gånger per natt."}
+{"noisy": "ingen illamånde, men känner sig matt.", "clean": "ingen illamående, men känner sig matt."}
+{"noisy": "blodprovena visar alat 0.9 µkat, annars bra.", "clean": "blodproverna visar alat 0.9 µkat, annars bra."}
+{"noisy": "ct hjäran utan blöding, inga tecken på infarkt.", "clean": "ct hjärnan utan blödning, inga tecken på infarkt."}
+{"noisy": "ingen feber idag men hade igår kväll 38 komma fyra.", "clean": "ingen feber idag men hade igår kväll 38,4."}
+{"noisy": "patient säger ‘det snurrar när jag reser mig’", "clean": "patienten säger ‘det snurrar när jag reser mig’."}
+{"noisy": "blodprover vissar lätt stegring av crp, inga infektionstecken.", "clean": "blodproverna visar lätt stegring av crp, inga infektionstecken."}
+{"noisy": "ingen hosta, men snuva och täppt näsa.", "clean": "ingen hosta, men snuva och täppt näsa."}
+{"noisy": "leverprover ok, men bilirubin lätt höjt.", "clean": "leverproverna okej, men bilirubin lätt höjt."}
+{"noisy": "ct thorax visade ärr efter tidigare infektion.", "clean": "ct thorax visade ärr efter tidigare infektion."}
+{"noisy": "patien säger han sov itne bra inatt.", "clean": "patienten säger han sov inte bra inatt."}
+{"noisy": "blodtryket 125/70, puls 86, temp normal.", "clean": "blodtrycket 125/70, pulsen 86, temperaturen normal."}
+{"noisy": "ingen smärta, men lite svindel vid gång.", "clean": "ingen smärta, men lite svindel vid gång."}
+{"noisy": "ekg visade lätt st-sänknig, ej signifikant.", "clean": "ekg visade lätt st-sänkning, ej signifikant."}
+{"noisy": "temp 38 komma två, puls hundra, patient varm.", "clean": "temperaturen 38,2, pulsen 100, patienten varm."}
+{"noisy": "ingen illamående längre, aptiten återställd.", "clean": "ingen illamående längre, aptiten återställd."}
+{"noisy": "blodprover visar leukocyter inom norm, crp sjunkit.", "clean": "blodproverna visar leukocyter inom norm, crp sjunkit."}
+{"noisy": "patient beskriver huggande smärta vid djup andning.", "clean": "patienten beskriver huggande smärta vid djup andning."}
+{"noisy": "ingen ny feber, patient pigg och glad.", "clean": "ingen ny feber, patienten pigg och glad."}
+{"noisy": "ct buk uatn patologiska fynd.", "clean": "ct buk utan patologiska fynd."}
+{"noisy": "blodtryket normalt, pulsen 78, temp 36 komma 9.", "clean": "blodtrycket normalt, pulsen 78, temperaturen 36,9."}
+{"noisy": "ingen värk men känner tryck över bröstet.", "clean": "ingen värk men känner tryck över bröstet."}
+{"noisy": "ekg rytm regelbunden, inga förändrignar.", "clean": "ekg rytmen regelbunden, inga förändringar."}
+{"noisy": "blodprover visar alat 1.1, crp 15.", "clean": "blodproverna visar alat 1.1, crp 15."}
+{"noisy": "patient säger att hostan blivit bättre men kvarstår lätt.", "clean": "patienten säger att hostan blivit bättre men kvarstår lätt."}
+{"noisy": "ingen kräkning, men lite illamånde kvar.", "clean": "ingen kräkning, men lite illamående kvar."}
+{"noisy": "temp 37 komma åtta, puls 92, tryck stabilt.", "clean": "temperaturen 37,8, pulsen 92, trycket stabilt."}
+{"noisy": "blodprover inom norm, urinprov utan anmärkning.", "clean": "blodproverna inom norm, urinprov utan anmärkning."}
+{"noisy": "patinet känner sig piggare idag.", "clean": "patienten känner sig piggare idag."}
+{"noisy": "ingen feber, patient sover bättre nu.", "clean": "ingen feber, patienten sover bättre nu."}
+{"noisy": "ekg normalt, rytmen sinus, inga avvikelser.", "clean": "ekg normalt, rytmen sinus, inga avvikelser."}
+{"noisy": "blodprover visar lätta förändrignar i leverstatus.", "clean": "blodproverna visar lätta förändringar i leverstatus."}
+{"noisy": "ingen hosta längre, patient opåverkad.", "clean": "ingen hosta längre, patienten opåverkad."}
+{"noisy": "ct thorax utan vätska, inga embolier.", "clean": "ct thorax utan vätska, inga embolier."}
+{"noisy": "blodtrycket 130/80, puls 82, temp 37 komma 1.", "clean": "blodtrycket 130/80, pulsen 82, temperaturen 37,1."}
+{"noisy": "ingen illamående, patient stabil.", "clean": "ingen illamående, patienten stabil."}
+{"noisy": "patien säger ‘det känns som hjärtat slår hårt’", "clean": "patienten säger ‘det känns som hjärtat slår hårt’."}
+{"noisy": "blodprover normala, crp sjunkit till 8.", "clean": "blodproverna normala, crp sjunkit till 8."}
+{"noisy": "ingen feber, aptiten god, patient pigg.", "clean": "ingen feber, aptiten god, patienten pigg."}
+{"noisy": "ct hjärna utan förändring, inga tecken på infarkt.", "clean": "ct hjärnan utan förändring, inga tecken på infarkt."}
+{"noisy": "ingen hosta, ingen snuva, patient lugn.", "clean": "ingen hosta, ingen snuva, patienten lugn."}
+{"noisy": "blodtrycket stabilt, pulsen normal, temp 36 komma 9.", "clean": "blodtrycket stabilt, pulsen normal, temperaturen 36,9."}
+{"noisy": "ingen smärta längre, patient mår bra.", "clean": "ingen smärta längre, patienten mår bra."}
+{"noisy": "ekg visade lätta artefakter men tolkas som normalt.", "clean": "ekg visade lätta artefakter men tolkas som normalt."}
+{"noisy": "blodprover normala, urin utan anmärkning.", "clean": "blodproverna normala, urinen utan anmärkning."}
+{"noisy": "ingen ny feber, sover gott, äter bra.", "clean": "ingen ny feber, sover gott, äter bra."}
+{"noisy": "patient mår bättre, andningen lugn och jämn.", "clean": "patienten mår bättre, andningen lugn och jämn."}
+{"noisy": "temp 37 komma 4, puls 86, blodtryck normalt.", "clean": "temperaturen 37,4, pulsen 86, blodtrycket normalt."}
+{"noisy": "blodprover normala, inga nya fynd.", "clean": "blodproverna normala, inga nya fynd."}
+{"noisy": "ingen illamående, aptiten god, patient glad.", "clean": "ingen illamående, aptiten god, patienten glad."}
+{"noisy": "ct buk utan patologiska fynd, ekg normalt.", "clean": "ct buk utan patologiska fynd, ekg normalt."}
+{"noisy": "ingen hosta, ingen feber, patient stabil.", "clean": "ingen hosta, ingen feber, patienten stabil."}
+{"noisy": "blodtrycket normalt, pulsen jämn, temp stabil.", "clean": "blodtrycket normalt, pulsen jämn, temperaturen stabil."}
+{"noisy": "ingen värk, patient pigg, sover gott.", "clean": "ingen värk, patienten pigg, sover gott."}
+{"noisy": "ekg utan förändringar, patient vaken.", "clean": "ekg utan förändringar, patienten vaken."}
+{"noisy": "blodprover visar inget avvikande, ct thorax normalt.", "clean": "blodproverna visar inget avvikande, ct thorax normalt."}
+{"noisy": "ingen illamånde, patient äter bra.", "clean": "ingen illamående, patienten äter bra."}
+{"noisy": "ct hjärna utan blödning, patient stabil.", "clean": "ct hjärnan utan blödning, patienten stabil."}
+{"noisy": "blodtrycket stabilt, pulsen regelbunden, temp 37 komma 0.", "clean": "blodtrycket stabilt, pulsen regelbunden, temperaturen 37,0."}
+{"noisy": "ingen feber längre, patient piggare.", "clean": "ingen feber längre, patienten piggare."}
+{"noisy": "ekg normalt, inga förändringar från tidigare.", "clean": "ekg normalt, inga förändringar från tidigare."}
+{"noisy": "blodprover normala, crp normalt.", "clean": "blodproverna normala, crp normalt."}
+{"noisy": "ingen hosta, patient lugn och glad.", "clean": "ingen hosta, patienten lugn och glad."}
+{"noisy": "blodtrycket normalt, pulsen jämn, temp stabil.", "clean": "blodtrycket normalt, pulsen jämn, temperaturen stabil."}
+{"noisy": "ingen illamående, aptiten god, patient pigg.", "clean": "ingen illamående, aptiten god, patienten pigg."}
+{"noisy": "ct thorax och buk utan fynd, patient stabil.", "clean": "ct thorax och buk utan fynd, patienten stabil."}
+{"noisy": "ingen feber, patient mår bra.", "clean": "ingen feber, patienten mår bra."}
+{"noisy": "blodprover visar normala värden, ekg normalt.", "clean": "blodproverna visar normala värden, ekg normalt."}
+{"noisy": "patient sover gott, ingen smärta rapporterad.", "clean": "patienten sover gott, ingen smärta rapporterad."}
+{"noisy": "ingen hosta, ingen feber, patient pigg.", "clean": "ingen hosta, ingen feber, patienten pigg."}
+{"noisy": "ct buk utan förändringar, inga vätskor.", "clean": "ct buk utan förändringar, inga vätskor."}
+{"noisy": "ingen illamående, ingen diarré, patient stabil.", "clean": "ingen illamående, ingen diarré, patienten stabil."}
+{"noisy": "blodtrycket stabilt, pulsen normal, temp 36 komma 9.", "clean": "blodtrycket stabilt, pulsen normal, temperaturen 36,9."}
+{"noisy": "ingen värk, ingen feber, patient lugn.", "clean": "ingen värk, ingen feber, patienten lugn."}
+{"noisy": "ekg visar sinusrytm, inga avvikelser.", "clean": "ekg visar sinusrytm, inga avvikelser."}
+{"noisy": "blodprover normala, ct thorax utan fynd.", "clean": "blodproverna normala, ct thorax utan fynd."}
+{"noisy": "ingen hosta, patient opåverkad.", "clean": "ingen hosta, patienten opåverkad."}
+{"noisy": "temp 37 komma 2, puls 88, blodtrycket 125/80.", "clean": "temperaturen 37,2, pulsen 88, blodtrycket 125/80."}
+{"noisy": "ingen illamående, patient pigg och glad.", "clean": "ingen illamående, patienten pigg och glad."}
+{"noisy": "eh patient säg att han har haft ont i magen sen igårr.", "clean": "eh patienten säger att han har haft ont i magen sedan igår."}
+{"noisy": "mmm ja det började efter maten tror jag sa han.", "clean": "mmm ja det började efter maten tror jag, sa han."}
+{"noisy": "blodtryket var hundra tjugo fem över sjuttio åtta.", "clean": "blodtrycket var 125 över 78."}
+{"noisy": "patient säg att hon känner sig konstigt yr i huvudet.", "clean": "patienten säger att hon känner sig konstigt yr i huvudet."}
+{"noisy": "temp trettisju komma åtta grader, puls åttio två.", "clean": "temperaturen 37,8 grader, pulsen 82."}
+{"noisy": "ingen feber idag men lite värk kvar i kroppen.", "clean": "ingen feber idag, men lite värk kvar i kroppen."}
+{"noisy": "eh vi tog crp igår och det var tjugo tre.", "clean": "eh vi tog crp igår och det var 23."}
+{"noisy": "patient mår okej men har svårt att sova.", "clean": "patienten mår okej men har svårt att sova."}
+{"noisy": "blodtrycket stabilt, pulsen åttiosju, temp trettiosju komma fem.", "clean": "blodtrycket stabilt, pulsen 87, temperaturen 37,5."}
+{"noisy": "ingen hosta längre men lite snuva kvar.", "clean": "ingen hosta längre men lite snuva kvar."}
+{"noisy": "mmm jag kände mig febrig men tog ingen temp.", "clean": "mmm jag kände mig febrig men tog ingen temperatur."}
+{"noisy": "patient säger att han har haft ont i halsen sen helgen.", "clean": "patienten säger att han har haft ont i halsen sedan helgen."}
+{"noisy": "eh ja hon hostar mest på morgonen, sa maken.", "clean": "eh ja, hon hostar mest på morgonen, sa maken."}
+{"noisy": "temp 38 komma två grader, patient svettas lite.", "clean": "temperaturen 38,2 grader, patienten svettas lite."}
+{"noisy": "blodprover visar crb 15 och leukocyter normala.", "clean": "blodproverna visar crp 15 och leukocyter normala."}
+{"noisy": "patient säg att det svider när hon kissar.", "clean": "patienten säger att det svider när hon kissar."}
+{"noisy": "mmm ja det kom igår kväll sa hon.", "clean": "mmm ja det kom igår kväll, sa hon."}
+{"noisy": "ingen illamånde, aptiten bra, patient pigg.", "clean": "ingen illamående, aptiten bra, patienten pigg."}
+{"noisy": "blodtrycket 130 över 80, puls 86, temp 37 komma fyra.", "clean": "blodtrycket 130 över 80, pulsen 86, temperaturen 37,4."}
+{"noisy": "eh patient verkar lite trött men kontaktbar.", "clean": "eh patienten verkar lite trött men kontaktbar."}
+{"noisy": "ingen smärta längre, sover bättre nu.", "clean": "ingen smärta längre, sover bättre nu."}
+{"noisy": "mmm han åt frukost normalt, ingen illamånde.", "clean": "mmm han åt frukost normalt, ingen illamående."}
+{"noisy": "blodtryket stabilt, inga avvikelser i puls.", "clean": "blodtrycket stabilt, inga avvikelser i puls."}
+{"noisy": "patient säg att hon blir andfådd i trappor.", "clean": "patienten säger att hon blir andfådd i trappor."}
+{"noisy": "ingen feber, men känner sig varm på kvällen.", "clean": "ingen feber, men känner sig varm på kvällen."}
+{"noisy": "ekg visar sinusrytm, inga förändringar.", "clean": "ekg visar sinusrytm, inga förändringar."}
+{"noisy": "eh ct thorax visade inget akut sa röntgenläkarn.", "clean": "eh ct thorax visade inget akut, sa röntgenläkaren."}
+{"noisy": "ingen hosta, ingen snuva, patient lugn.", "clean": "ingen hosta, ingen snuva, patienten lugn."}
+{"noisy": "blodtrycket normalt, pulsen 80, temp normal.", "clean": "blodtrycket normalt, pulsen 80, temperaturen normal."}
+{"noisy": "mmm patient säger att det känns bättre idag.", "clean": "mmm patienten säger att det känns bättre idag."}
+{"noisy": "ingen illamående längre, aptiten återkommen.", "clean": "ingen illamående längre, aptiten återkommen."}
+{"noisy": "blodprover normala, leverstatus okej.", "clean": "blodproverna normala, leverstatus okej."}
+{"noisy": "eh ja hon säger att det trycker över bröstet ibland.", "clean": "eh ja, hon säger att det trycker över bröstet ibland."}
+{"noisy": "ingen feber, ingen värk, patient pigg.", "clean": "ingen feber, ingen värk, patienten pigg."}
+{"noisy": "ct buk utan fynd, patient opåverkad.", "clean": "ct buk utan fynd, patienten opåverkad."}
+{"noisy": "blodprover visar crp sjutton, övrigt normalt.", "clean": "blodproverna visar crp 17, övrigt normalt."}
+{"noisy": "patient säg att hon hade frossa igår kväll.", "clean": "patienten säger att hon hade frossa igår kväll."}
+{"noisy": "eh nej ingen hosta sa han, bara lite snuva.", "clean": "eh nej, ingen hosta, sa han, bara lite snuva."}
+{"noisy": "ingen illamående, ingen yrsel, patient stabil.", "clean": "ingen illamående, ingen yrsel, patienten stabil."}
+{"noisy": "blodtrycket 128 över 75, puls 85, temp 37 komma ett.", "clean": "blodtrycket 128 över 75, pulsen 85, temperaturen 37,1."}
+{"noisy": "mmm patient verkar pigg men trött i kroppen.", "clean": "mmm patienten verkar pigg men trött i kroppen."}
+{"noisy": "ingen feber längre, sover gott nu.", "clean": "ingen feber längre, sover gott nu."}
+{"noisy": "eh ja det känns bättre sa patient.", "clean": "eh ja, det känns bättre, sa patienten."}
+{"noisy": "blodprover normala, crp sjunkit till åtta.", "clean": "blodproverna normala, crp sjunkit till åtta."}
+{"noisy": "ingen värk längre, aptiten god.", "clean": "ingen värk längre, aptiten god."}
+{"noisy": "patient säger att han svettas på natten.", "clean": "patienten säger att han svettas på natten."}
+{"noisy": "eh nej ingen smärta just nu sa hon.", "clean": "eh nej, ingen smärta just nu, sa hon."}
+{"noisy": "blodtryket stabilt, pulsen 90, temp 36 komma nio.", "clean": "blodtrycket stabilt, pulsen 90, temperaturen 36,9."}
+{"noisy": "mmm ja det började i förrgår sa patient.", "clean": "mmm ja, det började i förrgår, sa patienten."}
+{"noisy": "ingen hosta längre, patient mår bra.", "clean": "ingen hosta längre, patienten mår bra."}
+{"noisy": "blodprover visar alat 0.8, bilirubin lätt höjt.", "clean": "blodproverna visar alat 0.8, bilirubin lätt höjt."}
+{"noisy": "eh patient säger att hon känner sig yr när hon reser sig.", "clean": "eh patienten säger att hon känner sig yr när hon reser sig."}
+{"noisy": "ingen feber, patient pigg och glad.", "clean": "ingen feber, patienten pigg och glad."}
+{"noisy": "ct thorax utan vätska, inga tecken på emboli.", "clean": "ct thorax utan vätska, inga tecken på emboli."}
+{"noisy": "mmm han sov oroligt men åt frukost bra.", "clean": "mmm han sov oroligt men åt frukost bra."}
+{"noisy": "ingen illamånde, ingen värk, patient stabil.", "clean": "ingen illamående, ingen värk, patienten stabil."}
+{"noisy": "blodtrycket normalt, pulsen 84, temp 37 komma tre.", "clean": "blodtrycket normalt, pulsen 84, temperaturen 37,3."}
+{"noisy": "patient säger att hon svettas mer på nätterna.", "clean": "patienten säger att hon svettas mer på nätterna."}
+{"noisy": "eh ja han känner sig lite frusen på kvällarna.", "clean": "eh ja, han känner sig lite frusen på kvällarna."}
+{"noisy": "ingen hosta, andningen lugn och jämn.", "clean": "ingen hosta, andningen lugn och jämn."}
+{"noisy": "blodprover normala, urinprov utan anmärkning.", "clean": "blodproverna normala, urinprov utan anmärkning."}
+{"noisy": "mmm patienten åt lunch, ingen illamånde.", "clean": "mmm patienten åt lunch, ingen illamående."}
+{"noisy": "ingen feber längre, patient pigg.", "clean": "ingen feber längre, patienten pigg."}
+{"noisy": "blodtryket stabilt, temp 37 komma 0, puls normal.", "clean": "blodtrycket stabilt, temperaturen 37,0, pulsen normal."}
+{"noisy": "eh nej sa han, jag känner inget tryck nu.", "clean": "eh nej, sa han, jag känner inget tryck nu."}
+{"noisy": "ingen värk längre, aptiten tillbaka.", "clean": "ingen värk längre, aptiten tillbaka."}
+{"noisy": "patient säger att det känns okej idag.", "clean": "patienten säger att det känns okej idag."}
+{"noisy": "mmm han mår bättre, ingen feber längre.", "clean": "mmm han mår bättre, ingen feber längre."}
+{"noisy": "blodprover visar crp tio, övrigt inom referens.", "clean": "blodproverna visar crp 10, övrigt inom referens."}
+{"noisy": "eh patient trött men afebril, ingen hosta.", "clean": "eh patienten trött men afebril, ingen hosta."}
+{"noisy": "ingen illamående, sover gott, aptiten bra.", "clean": "ingen illamående, sover gott, aptiten bra."}
+{"noisy": "ct buk utan patologiska fynd, patient stabil.", "clean": "ct buk utan patologiska fynd, patienten stabil."}
+{"noisy": "mmm ja det började efter middagen sa hon.", "clean": "mmm ja, det började efter middagen, sa hon."}
+{"noisy": "ingen feber, patient lugn och orienterad.", "clean": "ingen feber, patienten lugn och orienterad."}
+{"noisy": "blodprover visar normala värden, ekg utan förändringar.", "clean": "blodproverna visar normala värden, ekg utan förändringar."}
+{"noisy": "eh han åt dåligt igår men bättre idag.", "clean": "eh han åt dåligt igår men bättre idag."}
+{"noisy": "ingen hosta, ingen snuva, patient opåverkad.", "clean": "ingen hosta, ingen snuva, patienten opåverkad."}
+{"noisy": "mmm patient mår bra, inga klagomål.", "clean": "mmm patienten mår bra, inga klagomål."}
+{"noisy": "blodtryket 130 över 80, puls 78, temp 37 komma ett.", "clean": "blodtrycket 130 över 80, pulsen 78, temperaturen 37,1."}
+{"noisy": "eh nej sa hon, ingen smärta nu.", "clean": "eh nej, sa hon, ingen smärta nu."}
+{"noisy": "ingen illamående, ingen kräkning, aptiten god.", "clean": "ingen illamående, ingen kräkning, aptiten god."}
+{"noisy": "ct thorax utan fynd, inga tecken på vätska.", "clean": "ct thorax utan fynd, inga tecken på vätska."}
+{"noisy": "mmm patient pigg, sover bra, ingen feber.", "clean": "mmm patienten pigg, sover bra, ingen feber."}
+{"noisy": "blodprover normala, ingen infektion.", "clean": "blodproverna normala, ingen infektion."}
+{"noisy": "eh ja det var bättre i morse sa patient.", "clean": "eh ja, det var bättre i morse, sa patienten."}
+{"noisy": "ingen hosta längre, patient glad och pigg.", "clean": "ingen hosta längre, patienten glad och pigg."}
+{"noisy": "blodtrycket stabilt, pulsen 90, temp 37 komma 3.", "clean": "blodtrycket stabilt, pulsen 90, temperaturen 37,3."}
+{"noisy": "ingen feber, patient äter bra.", "clean": "ingen feber, patienten äter bra."}
+{"noisy": "ct buk utan fynd, inga vätskor, patient stabil.", "clean": "ct buk utan fynd, inga vätskor, patienten stabil."}
+{"noisy": "eh nej ingen yrsel sa hon, bara trött.", "clean": "eh nej, ingen yrsel, sa hon, bara trött."}
+{"noisy": "blodprover visar alat normalt, crp lätt höjt.", "clean": "blodproverna visar alat normalt, crp lätt höjt."}
+{"noisy": "mmm han åt lunch, ingen illamånde längre.", "clean": "mmm han åt lunch, ingen illamående längre."}
+{"noisy": "ingen feber, patient pigg och vaken.", "clean": "ingen feber, patienten pigg och vaken."}
+{"noisy": "blodtrycket normalt, pulsen 80, temp 36 komma nio.", "clean": "blodtrycket normalt, pulsen 80, temperaturen 36,9."}
+{"noisy": "eh patient verkar må bra idag.", "clean": "eh patienten verkar må bra idag."}
+{"noisy": "ingen värk, ingen feber, patient sover bra.", "clean": "ingen värk, ingen feber, patienten sover bra."}
+{"noisy": "mmm ja hon känner sig bättre nu sa maken.", "clean": "mmm ja, hon känner sig bättre nu, sa maken."}
+{"noisy": "blodprover normala, ct thorax utan förändringar.", "clean": "blodproverna normala, ct thorax utan förändringar."}
+{"noisy": "ingen hosta, patient pigg och glad.", "clean": "ingen hosta, patienten pigg och glad."}
+{"noisy": "eh ja, det känns okej sa patient.", "clean": "eh ja, det känns okej, sa patienten."}
+{"noisy": "blodtrycket stabilt, pulsen normal, temp normal.", "clean": "blodtrycket stabilt, pulsen normal, temperaturen normal."}
+{"noisy": "eh doktor jag har haft ont i bröste sen igår kväll.", "clean": "eh doktor, jag har haft ont i bröstet sedan igår kväll."}
+{"noisy": "mmm okej kan du visa var det gör ont nånstans.", "clean": "mmm okej, kan du visa var det gör ont någonstans."}
+{"noisy": "det är här på vänser sida typ under revbenen.", "clean": "det är här på vänster sida, typ under revbenen."}
+{"noisy": "blodtryket va hundra sexti över nitti fyra.", "clean": "blodtrycket var 160 över 94."}
+{"noisy": "patient säg att hon har svårt o andas på natten.", "clean": "patienten säger att hon har svårt att andas på natten."}
+{"noisy": "eh ja det började efter jag tog medicinen.", "clean": "eh ja, det började efter jag tog medicinen."}
+{"noisy": "ingen feber men känner mig varm i ansikte.", "clean": "ingen feber men känner mig varm i ansiktet."}
+{"noisy": "puls åttioåtta, trycket stabilt, temp 37 komma 2.", "clean": "pulsen 88, trycket stabilt, temperaturen 37,2."}
+{"noisy": "mmm hon verkar trött men svarar korrekt.", "clean": "mmm hon verkar trött men svarar korrekt."}
+{"noisy": "blodprover visar crp 12 leukocyter normala.", "clean": "blodproverna visar crp 12, leukocyter normala."}
+{"noisy": "eh kan det va biverkning från medicin.", "clean": "eh kan det vara biverkning från medicinen."}
+{"noisy": "ct buk utan fri västka eller gas.", "clean": "ct buk utan fri vätska eller gas."}
+{"noisy": "patient har haft frossa i natt men ej feber nu.", "clean": "patienten har haft frossa i natt men ej feber nu."}
+{"noisy": "mmm ja hon hostar lite torrt fortfarande.", "clean": "mmm ja, hon hostar lite torrt fortfarande."}
+{"noisy": "ekg vissade sinusrytm utan st förändring.", "clean": "ekg visade sinusrytm utan st-förändring."}
+{"noisy": "eh okej vi kollar tempen igen senare.", "clean": "eh okej, vi kollar tempen igen senare."}
+{"noisy": "ingen illamånde längre aptiten tillbaka.", "clean": "ingen illamående längre, aptiten tillbaka."}
+{"noisy": "blodtrycket 125 över 78, puls 82, temp 37 komma ett.", "clean": "blodtrycket 125 över 78, pulsen 82, temperaturen 37,1."}
+{"noisy": "patient säg att han är trött hela tiden.", "clean": "patienten säger att han är trött hela tiden."}
+{"noisy": "mmm har du sovit nåt i natt.", "clean": "mmm har du sovit något i natt."}
+{"noisy": "nej bara lite svårt att somna sa patient.", "clean": "nej, bara lite svårt att somna, sa patienten."}
+{"noisy": "eh vi kan prova sömntablett ikväll.", "clean": "eh vi kan prova sömntablett ikväll."}
+{"noisy": "blodprover normala, leverstatus inom ref.", "clean": "blodproverna normala, leverstatus inom referens."}
+{"noisy": "ingen feber längre, hostan mild.", "clean": "ingen feber längre, hostan mild."}
+{"noisy": "mmm patient pigg äter bra inga klagomål.", "clean": "mmm patienten pigg, äter bra, inga klagomål."}
+{"noisy": "ct thorax utan fynd, inga embolier.", "clean": "ct thorax utan fynd, inga embolier."}
+{"noisy": "eh ja det känns bättre idag sa hon.", "clean": "eh ja, det känns bättre idag, sa hon."}
+{"noisy": "blodtrycket normalt, pulsen jämn, temp 36 komma 9.", "clean": "blodtrycket normalt, pulsen jämn, temperaturen 36,9."}
+{"noisy": "ingen värk längre, patient stabil.", "clean": "ingen värk längre, patienten stabil."}
+{"noisy": "mmm ja han åt lunch normalt idag.", "clean": "mmm ja, han åt lunch normalt idag."}
+{"noisy": "eh patient verkar orolig för medicinen.", "clean": "eh patienten verkar orolig för medicinen."}
+{"noisy": "ingen illamående, aptiten god.", "clean": "ingen illamående, aptiten god."}
+{"noisy": "blodprover visar alat 0.9, crp normalt.", "clean": "blodproverna visar alat 0.9, crp normalt."}
+{"noisy": "ct hjärna utan blöding inga infarkter.", "clean": "ct hjärnan utan blödning, inga infarkter."}
+{"noisy": "mmm han säger att det sticker i fingrarna ibland.", "clean": "mmm han säger att det sticker i fingrarna ibland."}
+{"noisy": "eh ja det kan vara cirkulation sa doktorn.", "clean": "eh ja, det kan vara cirkulation, sa doktorn."}
+{"noisy": "patient sover bättre, ingen smärta.", "clean": "patienten sover bättre, ingen smärta."}
+{"noisy": "blodtrycket stabilt, pulsen 90, temp 37 komma 3.", "clean": "blodtrycket stabilt, pulsen 90, temperaturen 37,3."}
+{"noisy": "ingen feber, patient lugn och orienterad.", "clean": "ingen feber, patienten lugn och orienterad."}
+{"noisy": "mmm ja han känns piggare idag.", "clean": "mmm ja, han känns piggare idag."}
+{"noisy": "eh okej vi tar nya prover imorgon.", "clean": "eh okej, vi tar nya prover imorgon."}
+{"noisy": "blodprover normala, inga avvikelser.", "clean": "blodproverna normala, inga avvikelser."}
+{"noisy": "patient säg att det svider vid urinering.", "clean": "patienten säger att det svider vid urinering."}
+{"noisy": "ingen illamående, ingen kräkning, aptiten god.", "clean": "ingen illamående, ingen kräkning, aptiten god."}
+{"noisy": "mmm hostan bättre, ingen feber längre.", "clean": "mmm hostan bättre, ingen feber längre."}
+{"noisy": "eh nej ingen smärta sa patient.", "clean": "eh nej, ingen smärta, sa patienten."}
+{"noisy": "blodtrycket 130/80, puls 88, temp 37 komma fyra.", "clean": "blodtrycket 130/80, pulsen 88, temperaturen 37,4."}
+{"noisy": "ingen värk längre, patient pigg.", "clean": "ingen värk längre, patienten pigg."}
+{"noisy": "mmm patient berättar att hon sov gott.", "clean": "mmm patienten berättar att hon sov gott."}
+{"noisy": "eh ja vi fortsätter samma medicin.", "clean": "eh ja, vi fortsätter samma medicin."}
+{"noisy": "blodprover visar crp 9, alat normalt.", "clean": "blodproverna visar crp 9, alat normalt."}
+{"noisy": "ingen feber, patient glad och pratsam.", "clean": "ingen feber, patienten glad och pratsam."}
+{"noisy": "mmm han åt middag bra, ingen illamånde.", "clean": "mmm han åt middag bra, ingen illamående."}
+{"noisy": "ct buk utan patologiska fynd, inga vätskor.", "clean": "ct buk utan patologiska fynd, inga vätskor."}
+{"noisy": "eh nej hon hostar bara lite ibland.", "clean": "eh nej, hon hostar bara lite ibland."}
+{"noisy": "blodtrycket stabilt, pulsen normal, temp stabil.", "clean": "blodtrycket stabilt, pulsen normal, temperaturen stabil."}
+{"noisy": "ingen smärta längre, aptiten god.", "clean": "ingen smärta längre, aptiten god."}
+{"noisy": "mmm patient pigg, inga besvär.", "clean": "mmm patienten pigg, inga besvär."}
+{"noisy": "eh ja han är lite trött sa sjuksköterskan.", "clean": "eh ja, han är lite trött, sa sjuksköterskan."}
+{"noisy": "blodprover visar inget avvikande, ekg normalt.", "clean": "blodproverna visar inget avvikande, ekg normalt."}
+{"noisy": "ingen feber längre, sover gott nu.", "clean": "ingen feber längre, sover gott nu."}
+{"noisy": "mmm hostan nästan borta, patient pigg.", "clean": "mmm hostan nästan borta, patienten pigg."}
+{"noisy": "eh okej vi avslutar antibiotikan idag.", "clean": "eh okej, vi avslutar antibiotikan idag."}
+{"noisy": "blodtrycket normalt, pulsen 82, temp 37 komma 0.", "clean": "blodtrycket normalt, pulsen 82, temperaturen 37,0."}
+{"noisy": "ingen värk, ingen feber, patient mår bra.", "clean": "ingen värk, ingen feber, patienten mår bra."}
+{"noisy": "mmm han verkar lite trött men svarar bra.", "clean": "mmm han verkar lite trött men svarar bra."}
+{"noisy": "eh ja det har blivit bättre sa hon.", "clean": "eh ja, det har blivit bättre, sa hon."}
+{"noisy": "blodprover normala, ingen infektion.", "clean": "blodproverna normala, ingen infektion."}
+{"noisy": "ingen illamående, patient pigg och vaken.", "clean": "ingen illamående, patienten pigg och vaken."}
+{"noisy": "mmm ja hon åt frukost bra idag.", "clean": "mmm ja, hon åt frukost bra idag."}
+{"noisy": "eh nej ingen smärta kvar sa patient.", "clean": "eh nej, ingen smärta kvar, sa patienten."}
+{"noisy": "blodtrycket stabilt, pulsen 80, temp 36 komma 9.", "clean": "blodtrycket stabilt, pulsen 80, temperaturen 36,9."}
+{"noisy": "ingen feber längre, patient stabil.", "clean": "ingen feber längre, patienten stabil."}
+{"noisy": "mmm patient glad, pratar normalt.", "clean": "mmm patienten glad, pratar normalt."}
+{"noisy": "eh okej vi följer upp imorgon.", "clean": "eh okej, vi följer upp imorgon."}
+{"noisy": "blodprover visar alat lätt stegrat, crp 10.", "clean": "blodproverna visar alat lätt stegrat, crp 10."}
+{"noisy": "ingen hosta, patient lugn och opåverkad.", "clean": "ingen hosta, patienten lugn och opåverkad."}
+{"noisy": "mmm ja han säger att det känns bättre.", "clean": "mmm ja, han säger att det känns bättre."}
+{"noisy": "eh patient trött men afebril.", "clean": "eh patienten trött men afebril."}
+{"noisy": "blodtrycket stabilt, pulsen normal, temp normal.", "clean": "blodtrycket stabilt, pulsen normal, temperaturen normal."}
+{"noisy": "ingen feber, patient pigg och glad.", "clean": "ingen feber, patienten pigg och glad."}
+{"noisy": "mmm hostan mild, andningen jämn.", "clean": "mmm hostan mild, andningen jämn."}
+{"noisy": "eh ja allt ser bra ut sa doktorn.", "clean": "eh ja, allt ser bra ut, sa doktorn."}
+{"noisy": "blodprover normala, crp sjunkit till sex.", "clean": "blodproverna normala, crp sjunkit till sex."}
+{"noisy": "ingen illamående, aptiten god.", "clean": "ingen illamående, aptiten god."}
+{"noisy": "mmm patient mår bra idag.", "clean": "mmm patienten mår bra idag."}
+{"noisy": "eh nej ingen feber längre sa hon.", "clean": "eh nej, ingen feber längre, sa hon."}
+{"noisy": "blodtrycket normalt, pulsen 86, temp 37 komma 2.", "clean": "blodtrycket normalt, pulsen 86, temperaturen 37,2."}
+{"noisy": "ingen värk längre, patient pigg och vaken.", "clean": "ingen värk längre, patienten pigg och vaken."}
+{"noisy": "mmm ja hon säger att det känns okej nu.", "clean": "mmm ja, hon säger att det känns okej nu."}
+{"noisy": "eh patient verkar nöjd med behandlingen.", "clean": "eh patienten verkar nöjd med behandlingen."}
+{"noisy": "blodprover visar normala värden, ekg stabilt.", "clean": "blodproverna visar normala värden, ekg stabilt."}
+{"noisy": "ingen feber, aptiten bra, patient glad.", "clean": "ingen feber, aptiten bra, patienten glad."}
+{"noisy": "mmm allt lugnt, patient pigg.", "clean": "mmm allt lugnt, patienten pigg."}
+{"noisy": "eh ja det är bra då sa doktorn.", "clean": "eh ja, det är bra då, sa doktorn."}
+{"noisy": "blodprover normala, ingen förändring.", "clean": "blodproverna normala, ingen förändring."}
+{"noisy": "ingen hosta, ingen snuva, patient opåverkad.", "clean": "ingen hosta, ingen snuva, patienten opåverkad."}
+{"noisy": "mmm ja patient mår bättre.", "clean": "mmm ja, patienten mår bättre."}
+{"noisy": "eh nej ingen värk längre sa patient.", "clean": "eh nej, ingen värk längre, sa patienten."}
+{"noisy": "blodtrycket stabilt, pulsen 84, temp 36 komma 8.", "clean": "blodtrycket stabilt, pulsen 84, temperaturen 36,8."}
+{"noisy": "ingen feber, patient stabil och lugn.", "clean": "ingen feber, patienten stabil och lugn."}
+{"noisy": "mmm han åt lunch, ingen illamånde längre.", "clean": "mmm han åt lunch, ingen illamående längre."}
+{"noisy": "eh ja vi kan skriva hem henne imorgon.", "clean": "eh ja, vi kan skriva hem henne imorgon."}
+{"noisy": "blodprover visar crp normalt, alat lätt höjt.", "clean": "blodproverna visar crp normalt, alat lätt höjt."}
+{"noisy": "patieten kom in med bröstsmärta sedan i morse.", "clean": "patienten kom in med bröstsmärta sedan i morse."}
+{"noisy": "blodtryket låg på 155 över 92 vid ankomst.", "clean": "blodtrycket låg på 155 över 92 vid ankomst."}
+{"noisy": "mmm han säg att smärtan går mot vänster arm.", "clean": "mmm han säger att smärtan går mot vänster arm."}
+{"noisy": "eh ja det började när jag bar matkassarna.", "clean": "eh ja, det började när jag bar matkassarna."}
+{"noisy": "ct thorax visde ingen emboli men lätt vätska basalt.", "clean": "ct thorax visade ingen emboli men lätt vätska basalt."}
+{"noisy": "blodprover visar troponin lätt förhöjt.", "clean": "blodproverna visar troponin lätt förhöjt."}
+{"noisy": "ekg visade lätt st-höjning i avl II och III.", "clean": "ekg visade lätt st-höjning i avl II och III."}
+{"noisy": "eh vi startar nitro-infusion och monitorering.", "clean": "eh vi startar nitro-infusion och monitorering."}
+{"noisy": "patient säg han mår bättre nu efter nitro.", "clean": "patienten säger han mår bättre nu efter nitro."}
+{"noisy": "temp trettiosju komma noll, puls 88, bp stabilt.", "clean": "temperaturen 37,0, pulsen 88, bp stabilt."}
+{"noisy": "inga nya smärtor rapporterd under natten.", "clean": "inga nya smärtor rapporterade under natten."}
+{"noisy": "mmm hon åt frukost bra, ingen illamånde.", "clean": "mmm hon åt frukost bra, ingen illamående."}
+{"noisy": "eh ja vi tar nytt ekg om 30 minuter.", "clean": "eh ja, vi tar nytt ekg om 30 minuter."}
+{"noisy": "blodprover visar crp 8, alat normalt.", "clean": "blodproverna visar crp 8, alat normalt."}
+{"noisy": "ingen feber, patient stabil hela dagen.", "clean": "ingen feber, patienten stabil hela dagen."}
+{"noisy": "mmm patient pigg, pratar med familjen.", "clean": "mmm patienten pigg, pratar med familjen."}
+{"noisy": "eh doktorn säger att han får gå hem imorrn.", "clean": "eh doktorn säger att han får gå hem imorgon."}
+{"noisy": "ingen värk kvar, aptiten god, sover bra.", "clean": "ingen värk kvar, aptiten god, sover bra."}
+{"noisy": "blodtryket 128 över 76, puls 84, temp 36 komma 9.", "clean": "blodtrycket 128 över 76, pulsen 84, temperaturen 36,9."}
+{"noisy": "ingen hosta, andningen lugn och jämn.", "clean": "ingen hosta, andningen lugn och jämn."}
+{"noisy": "mmm ja hon verkar pigg nu faktiskt.", "clean": "mmm ja, hon verkar pigg nu faktiskt."}
+{"noisy": "eh vi skriver ut betablockare enligt rutin.", "clean": "eh vi skriver ut betablockerare enligt rutin."}
+{"noisy": "patient säg att han sov dåligt pga ljudet.", "clean": "patienten säger att han sov dåligt på grund av ljudet."}
+{"noisy": "blodprover visar alat 1.0 µkat, bilirubin normalt.", "clean": "blodproverna visar alat 1.0 µkat, bilirubin normalt."}
+{"noisy": "eh ja ta även nytt crp i morgon bitti.", "clean": "eh ja, ta även nytt crp i morgon bitti."}
+{"noisy": "ingen feber längre, patient mår bra.", "clean": "ingen feber längre, patienten mår bra."}
+{"noisy": "mmm hon hostar lite men annars okej.", "clean": "mmm hon hostar lite men annars okej."}
+{"noisy": "ct buk utan fri västka, inga gasfickor.", "clean": "ct buk utan fri vätska, inga gasfickor."}
+{"noisy": "eh nej ingen smärta sa hon idag.", "clean": "eh nej, ingen smärta, sa hon idag."}
+{"noisy": "blodtrycket 130 över 80, puls 90, temp 37 komma 4.", "clean": "blodtrycket 130 över 80, pulsen 90, temperaturen 37,4."}
+{"noisy": "ingen värk längre, aptiten bättre.", "clean": "ingen värk längre, aptiten bättre."}
+{"noisy": "mmm patient berättar att han mår bra.", "clean": "mmm patienten berättar att han mår bra."}
+{"noisy": "eh ja vi avslutar droppet nu.", "clean": "eh ja, vi avslutar droppet nu."}
+{"noisy": "blodprover normala, ekg utan förändring.", "clean": "blodproverna normala, ekg utan förändring."}
+{"noisy": "ingen feber, ingen hosta, patient pigg.", "clean": "ingen feber, ingen hosta, patienten pigg."}
+{"noisy": "mmm ja det känns bra sa han.", "clean": "mmm ja, det känns bra, sa han."}
+{"noisy": "eh patient verkar trött men nöjd.", "clean": "eh patienten verkar trött men nöjd."}
+{"noisy": "blodtrycket stabilt, puls 82, temp 37 komma 1.", "clean": "blodtrycket stabilt, pulsen 82, temperaturen 37,1."}
+{"noisy": "ingen illamånde, aptiten tillbaka.", "clean": "ingen illamående, aptiten tillbaka."}
+{"noisy": "mmm ja hon åt middag normalt.", "clean": "mmm ja, hon åt middag normalt."}
+{"noisy": "eh vi bokar återbesök om en vecka.", "clean": "eh vi bokar återbesök om en vecka."}
+{"noisy": "blodprover visar crp 7, alat 0.8 µkat.", "clean": "blodproverna visar crp 7, alat 0.8 µkat."}
+{"noisy": "ingen feber längre, patient stabil.", "clean": "ingen feber längre, patienten stabil."}
+{"noisy": "mmm allt lugnt, patient glad.", "clean": "mmm allt lugnt, patienten glad."}
+{"noisy": "eh ja, inget nytt i status.", "clean": "eh ja, inget nytt i status."}
+{"noisy": "blodtryket normalt, temp 36 komma 8.", "clean": "blodtrycket normalt, temperaturen 36,8."}
+{"noisy": "ingen hosta, andningen fri.", "clean": "ingen hosta, andningen fri."}
+{"noisy": "mmm patient pigg, inga besvär.", "clean": "mmm patienten pigg, inga besvär."}
+{"noisy": "eh nej ingen feber sa hon.", "clean": "eh nej, ingen feber, sa hon."}
+{"noisy": "blodprover normala, urinprov ua.", "clean": "blodproverna normala, urinprov ua."}
+{"noisy": "ingen värk, patient stabil.", "clean": "ingen värk, patienten stabil."}
+{"noisy": "mmm ja hon so­ver bra nu.", "clean": "mmm ja, hon sover bra nu."}
+{"noisy": "eh vi följer upp med vårdcentralen.", "clean": "eh vi följer upp med vårdcentralen."}
+{"noisy": "blodtrycket stabilt, puls 88, temp 37,0.", "clean": "blodtrycket stabilt, pulsen 88, temperaturen 37,0."}
+{"noisy": "ingen feber, ingen hosta, allt bra.", "clean": "ingen feber, ingen hosta, allt bra."}
+{"noisy": "mmm ja hon mår bättre nu.", "clean": "mmm ja, hon mår bättre nu."}
+{"noisy": "eh patient är vaken och orienterad.", "clean": "eh patienten är vaken och orienterad."}
+{"noisy": "blodprover normala, ct thorax utan fynd.", "clean": "blodproverna normala, ct thorax utan fynd."}
+{"noisy": "ingen illamående, aptiten god.", "clean": "ingen illamående, aptiten god."}
+{"noisy": "mmm ja han äter bra nu.", "clean": "mmm ja, han äter bra nu."}
+{"noisy": "eh nej ingen smärta sa patient.", "clean": "eh nej, ingen smärta, sa patienten."}
+{"noisy": "blodtrycket 128 över 79, puls 83, temp 37 komma 2.", "clean": "blodtrycket 128 över 79, pulsen 83, temperaturen 37,2."}
+{"noisy": "ingen feber, patient glad och pigg.", "clean": "ingen feber, patienten glad och pigg."}
+{"noisy": "mmm han hostar fortfarande lite.", "clean": "mmm han hostar fortfarande lite."}
+{"noisy": "eh ja allt ser bra ut sa doktor.", "clean": "eh ja, allt ser bra ut, sa doktorn."}
+{"noisy": "blodprover normala, crp sjunkit till 6.", "clean": "blodproverna normala, crp sjunkit till 6."}
+{"noisy": "ingen värk längre, aptiten bra.", "clean": "ingen värk längre, aptiten bra."}
+{"noisy": "mmm patient säger han mår bra.", "clean": "mmm patienten säger han mår bra."}
+{"noisy": "eh nej ingen yrsel idag.", "clean": "eh nej, ingen yrsel idag."}
+{"noisy": "blodtrycket normalt, pulsen 80, temp 36,9.", "clean": "blodtrycket normalt, pulsen 80, temperaturen 36,9."}
+{"noisy": "ingen feber, patient stabil.", "clean": "ingen feber, patienten stabil."}
+{"noisy": "mmm ja hon verkar pigg idag.", "clean": "mmm ja, hon verkar pigg idag."}
+{"noisy": "eh ja vi kan skriva hem henne imorgon.", "clean": "eh ja, vi kan skriva hem henne imorgon."}
+{"noisy": "blodprover normala, alat inom ref.", "clean": "blodproverna normala, alat inom referens."}
+{"noisy": "ingen hosta eller feber, patient glad.", "clean": "ingen hosta eller feber, patienten glad."}
+{"noisy": "mmm allt stabilt, ingen oro.", "clean": "mmm allt stabilt, ingen oro."}
+{"noisy": "eh nej ingen värk nu sa hon.", "clean": "eh nej, ingen värk nu, sa hon."}
+{"noisy": "blodtrycket 120 över 75, puls 82, temp 36 komma 7.", "clean": "blodtrycket 120 över 75, pulsen 82, temperaturen 36,7."}
+{"noisy": "ingen feber, patient mår bra.", "clean": "ingen feber, patienten mår bra."}
+{"noisy": "mmm ja hon äter bra igen.", "clean": "mmm ja, hon äter bra igen."}
+{"noisy": "eh vi avslutar behandlingen idag.", "clean": "eh vi avslutar behandlingen idag."}
+{"noisy": "blodprover normala, inga nya fynd.", "clean": "blodproverna normala, inga nya fynd."}
+{"noisy": "ingen illamående, aptiten god.", "clean": "ingen illamående, aptiten god."}
+{"noisy": "mmm han mår bra, ingen feber.", "clean": "mmm han mår bra, ingen feber."}
+{"noisy": "eh ja allt ser bra ut sa sjuksköterskan.", "clean": "eh ja, allt ser bra ut, sa sjuksköterskan."}
+{"noisy": "blodtrycket stabilt, puls 84, temp 37,0.", "clean": "blodtrycket stabilt, pulsen 84, temperaturen 37,0."}
+{"noisy": "ingen feber, ingen värk, patient pigg.", "clean": "ingen feber, ingen värk, patienten pigg."}
+{"noisy": "mmm ja hon verkar frisk nu.", "clean": "mmm ja, hon verkar frisk nu."}
+{"noisy": "eh nej ingen hosta sa han.", "clean": "eh nej, ingen hosta, sa han."}
+{"noisy": "blodprover inom normalt intervall, ekg ok.", "clean": "blodproverna inom normalt intervall, ekg okej."}
+{"noisy": "ingen illamående, patient glad.", "clean": "ingen illamående, patienten glad."}
+{"noisy": "mmm allt bra, ingen ny feber.", "clean": "mmm allt bra, ingen ny feber."}
+{"noisy": "eh ja hon känner sig bättre idag.", "clean": "eh ja, hon känner sig bättre idag."}
+{"noisy": "blodtrycket stabilt, puls 82, temp 37 komma 1.", "clean": "blodtrycket stabilt, pulsen 82, temperaturen 37,1."}
+{"noisy": "ingen hosta, ingen snuvva, patient pigg.", "clean": "ingen hosta, ingen snuva, patienten pigg."}
+{"noisy": "mmm patient säger allt okej.", "clean": "mmm patienten säger allt okej."}
+{"noisy": "eh nej ingen värk, allt bra.", "clean": "eh nej, ingen värk, allt bra."}
+{"noisy": "blodprover normala, ct utan fynd.", "clean": "blodproverna normala, ct utan fynd."}
+{"noisy": "mmm ja hon har lite huvudverk på morgonen.", "clean": "mmm ja, hon har lite huvudvärk på morgonen."}
+{"noisy": "eh patient säg att hon tog fel dos av medicinen igår.", "clean": "eh patienten säger att hon tog fel dos av medicinen igår."}
+{"noisy": "blodtrycket något högre idag, 145 över 85.", "clean": "blodtrycket något högre idag, 145 över 85."}
+{"noisy": "ingen feber, aptiten bra, patient lugn och vaken.", "clean": "ingen feber, aptiten bra, patienten lugn och vaken."}
+{"noisy": "eh nej ingen värk längre, patient pigg och glad.", "clean": "eh nej, ingen värk längre, patienten pigg och glad."}
 {"clean": "För att uppnå detta genomgår andningen följande fyra faser: ventilation (in och utflöde av luft) gasutbyte (diffusion av syrgas och koldioxid mellan blod och alveoler), även kallat extern respiration transport av syrgas och koldioxid till och från cellerna, även kallat intern andning reglering av ventilationen En människa andas under ett dygn mellan tio och 20 kubikmeter luft, beroende på kroppsansträngning", "noisy": "ofr att uppn detta genomågr andni ngen foljande fyra faser ventilation (in ochutflode av luft) gasutbte (diffusion av syrgasoch koldioixd mellan blod ochalveoler), även kallat exetrn respiration trransport av srygaso ch koldioxid till och från cellerna även kallat intern anddning reglering va ventilatioonen en mmänn iska andas under ett dygn mellan tiio och 20 kubikmeter luft, beroende på kroppsanns trängning", "metadata": {"is_clean": false, "error_types": ["char_swap", "char_delete", "char_duplicate", "vowel_confusion", "word_split", "word_merge", "lowercase", "punct_removal"], "noise_scale": 0.5}}
 {"clean": "Tandröta, som förr var mycket vanligt redan i tidig barndom[källa behövs] kunde därmed inte definieras som ett sjukdomstillstånd, eftersom större delen av befolkningen var angripen och hela befolkningen kunde inte tilldelas en sjukroll på grund av ett så vardagligt tillstånd", "noisy": "tandruta, som furr var myck et vanliggt redan i tidg barndom[kalla behuvs] kunde darmed inte edifnieras soom ett sjudkomstillstond eftersom sturre delen av befolkninenvar angrippe no ch hela befolkningn kunnde inte tilldelas en sjukroll ppogrundd av ett so vardalgigt i lstond", "metadata": {"is_clean": false, "error_types": ["char_duplicate", "char_delete", "char_swap", "vowel_confusion", "word_split", "word_merge", "lowercase", "punct_removal"], "noise_scale": 1.0}}
 {"clean": "Exempel på signalsymptom för olika cancertyper är:", "noisy": "Exempel på signalsymptom fru oo lika cancertyper ärr", "metadata": {"is_clean": false, "error_types": ["char_swap", "char_duplicate", "vowel_confusion", "word_split", "punct_removal"], "noise_scale": 1.0}}
